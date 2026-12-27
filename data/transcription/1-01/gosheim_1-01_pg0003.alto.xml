@@ -1,0 +1,2563 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+    xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-3.xsd">
+    <Description>
+        <MeasurementUnit>pixel</MeasurementUnit>
+        <sourceImageInformation>
+            <fileName>/data/image-sources/eichstaett/gosheim/1-01/gosheim_1-01_pg0003.jpg</fileName>
+        </sourceImageInformation>
+        <Processing ID="OCR_0">
+            <processingCategory>other</processingCategory>
+            <processingStepDescription>unknown</processingStepDescription>
+            <processingSoftware>
+                <softwareName>kraken</softwareName>
+                <softwareVersion>7.1</softwareVersion>
+            </processingSoftware>
+        </Processing>
+    </Description>
+    <Tags>
+        <OtherTag DESCRIPTION="" ID="TYPE_1" TYPE="type" LABEL="default"/>
+        <OtherTag DESCRIPTION="" ID="TYPE_2" TYPE="type" LABEL="text"/>
+    </Tags>
+    <Layout>
+        <Page WIDTH="715" HEIGHT="2263" PHYSICAL_IMG_NR="0" ID="page_0">
+            <PrintSpace HPOS="0" VPOS="0" WIDTH="715" HEIGHT="2263">
+                <TextBlock ID="_330aa125-bf5d-40ec-bcb0-f5ac22d436c0" HPOS="5" VPOS="0" WIDTH="708" HEIGHT="1210" TAGREFS="TYPE_2">
+<Shape>
+                        <Polygon POINTS="93 0 613 0 663 20 684 85 699 84 689 50 713 10 713 99 688 105 693 230 678 260 693 275 638 385 608 407 673 553 648 773 683 804 688 944 713 1005 713 1090 698 1091 688 1140 648 1165 441 1210 275 1190 70 1205 50 1190 40 1010 15 954 55 783 45 603 25 577 40 352 5 330 5 266 40 250 60 201 50 155 10 139 20 120 5 105 25 55 90 49 93 0"/>
+                    </Shape>
+                    <TextLine ID="_bdaf4ffc-8a86-4682-b53f-c706088ff861" HPOS="161" VPOS="10" WIDTH="480" HEIGHT="57" BASELINE="162 45 641 38" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="162 45 162 67 266 57 290 66 292 66 293 66 294 66 317 56 376 65 377 65 378 65 404 55 424 65 425 65 426 65 427 65 468 55 512 61 513 61 514 61 516 61 528 54 542 60 543 60 545 60 546 60 547 60 561 51 630 56 631 56 633 56 634 56 641 50 641 38 638 21 594 21 580 10 579 10 577 10 545 10 543 10 494 12 493 12 492 12 475 23 458 13 456 13 455 13 454 13 453 13 438 26 290 26 270 16 269 16 268 16 266 16 236 27 206 15 205 15 203 15 161 23 162 45"/>
+                        </Shape>
+                        <String ID="segment_0" CONTENT="Anno9636." HPOS="185" VPOS="17" WIDTH="229" HEIGHT="48" WC="0.8358">
+                            <Shape>
+                                <Polygon POINTS="185 19 185 65 414 60 414 26"/>
+                            </Shape>
+                            <Glyph ID="char_0" CONTENT="A" HPOS="185" VPOS="19" WIDTH="0" HEIGHT="46" GC="0.9932">
+                                <Shape>
+                                    <Polygon POINTS="185 19 185 65 185 65 185 19"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_1" CONTENT="n" HPOS="222" VPOS="21" WIDTH="0" HEIGHT="40" GC="0.993">
+                                <Shape>
+                                    <Polygon POINTS="222 21 222 61 222 61 222 21"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_2" CONTENT="n" HPOS="249" VPOS="22" WIDTH="0" HEIGHT="37" GC="0.8207">
+                                <Shape>
+                                    <Polygon POINTS="249 22 249 59 249 59 249 22"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_3" CONTENT="o" HPOS="272" VPOS="17" WIDTH="0" HEIGHT="42" GC="0.809">
+                                <Shape>
+                                    <Polygon POINTS="272 17 272 59 272 59 272 17"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_4" CONTENT="9" HPOS="299" VPOS="26" WIDTH="0" HEIGHT="38" GC="0.475">
+                                <Shape>
+                                    <Polygon POINTS="299 26 299 64 299 64 299 26"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_5" CONTENT="6" HPOS="327" VPOS="26" WIDTH="0" HEIGHT="32" GC="0.7727">
+                                <Shape>
+                                    <Polygon POINTS="327 26 327 58 327 58 327 26"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_6" CONTENT="3" HPOS="359" VPOS="26" WIDTH="0" HEIGHT="36" GC="0.9647">
+                                <Shape>
+                                    <Polygon POINTS="359 26 359 62 359 62 359 26"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_7" CONTENT="6" HPOS="391" VPOS="26" WIDTH="0" HEIGHT="34" GC="0.9802">
+                                <Shape>
+                                    <Polygon POINTS="391 26 391 60 391 60 391 26"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_8" CONTENT="." HPOS="414" VPOS="26" WIDTH="0" HEIGHT="34" GC="0.7138">
+                                <Shape>
+                                    <Polygon POINTS="414 26 414 60 414 60 414 26"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_1" HPOS="423"  VPOS="26" WIDTH="5"  HEIGHT="39"/>
+                        <String ID="segment_2" CONTENT="Mesetonio" HPOS="437" VPOS="10" WIDTH="179" HEIGHT="52" WC="0.8002">
+                            <Shape>
+                                <Polygon POINTS="437 26 437 62 616 55 616 21"/>
+                            </Shape>
+                            <Glyph ID="char_10" CONTENT="M" HPOS="437" VPOS="26" WIDTH="0" HEIGHT="36" GC="0.4287">
+                                <Shape>
+                                    <Polygon POINTS="437 26 437 62 437 62 437 26"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_11" CONTENT="e" HPOS="478" VPOS="21" WIDTH="0" HEIGHT="35" GC="0.8766">
+                                <Shape>
+                                    <Polygon POINTS="478 21 478 56 478 56 478 21"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_12" CONTENT="s" HPOS="510" VPOS="11" WIDTH="0" HEIGHT="50" GC="0.9459">
+                                <Shape>
+                                    <Polygon POINTS="510 11 510 61 510 61 510 11"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_13" CONTENT="e" HPOS="524" VPOS="11" WIDTH="0" HEIGHT="45" GC="0.9039">
+                                <Shape>
+                                    <Polygon POINTS="524 11 524 56 524 56 524 11"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_14" CONTENT="t" HPOS="542" VPOS="10" WIDTH="0" HEIGHT="50" GC="0.9594">
+                                <Shape>
+                                    <Polygon POINTS="542 10 542 60 542 60 542 10"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_15" CONTENT="o" HPOS="565" VPOS="10" WIDTH="0" HEIGHT="41" GC="0.719">
+                                <Shape>
+                                    <Polygon POINTS="565 10 565 51 565 51 565 10"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_16" CONTENT="n" HPOS="583" VPOS="12" WIDTH="0" HEIGHT="41" GC="0.7533">
+                                <Shape>
+                                    <Polygon POINTS="583 12 583 53 583 53 583 12"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_17" CONTENT="i" HPOS="606" VPOS="21" WIDTH="0" HEIGHT="33" GC="0.6737">
+                                <Shape>
+                                    <Polygon POINTS="606 21 606 54 606 54 606 21"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_18" CONTENT="o" HPOS="616" VPOS="21" WIDTH="0" HEIGHT="34" GC="0.9415">
+                                <Shape>
+                                    <Polygon POINTS="616 21 616 55 616 55 616 21"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_743f74dc-e274-4d64-9380-3e4fdd32c7d0" HPOS="85" VPOS="50" WIDTH="570" HEIGHT="78" BASELINE="88 113 310 91 540 80 655 81" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="88 113 89 128 229 108 266 118 268 118 269 118 270 118 290 109 327 113 328 113 329 113 331 113 351 100 409 109 410 109 411 109 412 109 426 100 485 104 487 104 488 104 518 90 654 90 655 81 653 56 629 57 619 50 618 50 616 50 615 50 614 50 587 57 574 51 572 51 571 51 570 51 526 65 478 65 430 56 429 56 427 56 426 56 426 57 416 66 396 64 395 64 394 64 392 64 392 65 386 71 366 61 365 61 363 61 362 61 361 61 346 71 308 59 307 59 305 59 185 66 183 66 182 66 152 88 85 90 88 113"/>
+                        </Shape>
+                        <String ID="segment_3" CONTENT="opalab" HPOS="101" VPOS="65" WIDTH="100" HEIGHT="61" WC="0.6016">
+                            <Shape>
+                                <Polygon POINTS="101 90 104 126 201 112 197 65"/>
+                            </Shape>
+                            <Glyph ID="char_19" CONTENT="o" HPOS="101" VPOS="90" WIDTH="3" HEIGHT="36" GC="0.7115">
+                                <Shape>
+                                    <Polygon POINTS="101 90 104 126 104 126 101 90"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_20" CONTENT="p" HPOS="120" VPOS="89" WIDTH="3" HEIGHT="34" GC="0.5057">
+                                <Shape>
+                                    <Polygon POINTS="120 89 123 123 123 123 120 89"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_21" CONTENT="a" HPOS="145" VPOS="88" WIDTH="3" HEIGHT="32" GC="0.7334">
+                                <Shape>
+                                    <Polygon POINTS="145 88 148 120 148 120 145 88"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_22" CONTENT="l" HPOS="169" VPOS="76" WIDTH="4" HEIGHT="40" GC="0.8257">
+                                <Shape>
+                                    <Polygon POINTS="169 76 173 116 173 116 169 76"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_23" CONTENT="a" HPOS="182" VPOS="66" WIDTH="5" HEIGHT="48" GC="0.5841">
+                                <Shape>
+                                    <Polygon POINTS="182 66 187 114 187 114 182 66"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_24" CONTENT="b" HPOS="197" VPOS="65" WIDTH="4" HEIGHT="47" GC="0.2493">
+                                <Shape>
+                                    <Polygon POINTS="197 65 201 112 201 112 197 65"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_4" HPOS="217"  VPOS="64" WIDTH="4"  HEIGHT="45"/>
+                        <String ID="segment_5" CONTENT="sart" HPOS="231" VPOS="60" WIDTH="55" HEIGHT="58" WC="0.4994">
+                            <Shape>
+                                <Polygon POINTS="231 63 235 110 286 111 281 60"/>
+                            </Shape>
+                            <Glyph ID="char_26" CONTENT="s" HPOS="231" VPOS="63" WIDTH="4" HEIGHT="47" GC="0.5951">
+                                <Shape>
+                                    <Polygon POINTS="231 63 235 110 235 110 231 63"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_27" CONTENT="a" HPOS="246" VPOS="62" WIDTH="5" HEIGHT="52" GC="0.5401">
+                                <Shape>
+                                    <Polygon POINTS="246 62 251 114 251 114 246 62"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_28" CONTENT="r" HPOS="261" VPOS="62" WIDTH="5" HEIGHT="56" GC="0.2941">
+                                <Shape>
+                                    <Polygon POINTS="261 62 266 118 266 118 261 62"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_29" CONTENT="t" HPOS="281" VPOS="60" WIDTH="5" HEIGHT="51" GC="0.5683">
+                                <Shape>
+                                    <Polygon POINTS="281 60 286 111 286 111 281 60"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_6" HPOS="305"  VPOS="59" WIDTH="5"  HEIGHT="52"/>
+                        <String ID="segment_7" CONTENT="duan" HPOS="327" VPOS="61" WIDTH="61" HEIGHT="52" WC="0.4034">
+                            <Shape>
+                                <Polygon POINTS="327 65 329 113 388 106 386 71"/>
+                            </Shape>
+                            <Glyph ID="char_31" CONTENT="d" HPOS="327" VPOS="65" WIDTH="2" HEIGHT="48" GC="0.4465">
+                                <Shape>
+                                    <Polygon POINTS="327 65 329 113 329 113 327 65"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_32" CONTENT="u" HPOS="346" VPOS="71" WIDTH="1" HEIGHT="31" GC="0.3961">
+                                <Shape>
+                                    <Polygon POINTS="346 71 347 102 347 102 346 71"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_33" CONTENT="a" HPOS="366" VPOS="61" WIDTH="2" HEIGHT="42" GC="0.3394">
+                                <Shape>
+                                    <Polygon POINTS="366 61 368 103 368 103 366 61"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_34" CONTENT="n" HPOS="386" VPOS="71" WIDTH="2" HEIGHT="35" GC="0.4313">
+                                <Shape>
+                                    <Polygon POINTS="386 71 388 106 388 106 386 71"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_8" HPOS="410"  VPOS="65" WIDTH="2"  HEIGHT="44"/>
+                        <String ID="segment_9" CONTENT="propp" HPOS="420" VPOS="58" WIDTH="71" HEIGHT="45" WC="0.7652">
+                            <Shape>
+                                <Polygon POINTS="420 63 422 103 491 103 489 65"/>
+                            </Shape>
+                            <Glyph ID="char_36" CONTENT="p" HPOS="420" VPOS="63" WIDTH="2" HEIGHT="40" GC="0.3191">
+                                <Shape>
+                                    <Polygon POINTS="420 63 422 103 422 103 420 63"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_37" CONTENT="r" HPOS="439" VPOS="58" WIDTH="8" HEIGHT="43" GC="0.8258">
+                                <Shape>
+                                    <Polygon POINTS="439 58 442 101 447 101 445 59"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_38" CONTENT="o" HPOS="455" VPOS="61" WIDTH="2" HEIGHT="41" GC="0.8967">
+                                <Shape>
+                                    <Polygon POINTS="455 61 457 102 457 102 455 61"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_39" CONTENT="p" HPOS="474" VPOS="64" WIDTH="2" HEIGHT="39" GC="0.8967">
+                                <Shape>
+                                    <Polygon POINTS="474 64 476 103 476 103 474 64"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_40" CONTENT="p" HPOS="489" VPOS="65" WIDTH="2" HEIGHT="38" GC="0.8876">
+                                <Shape>
+                                    <Polygon POINTS="489 65 491 103 491 103 489 65"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_10" HPOS="514"  VPOS="65" WIDTH="5"  HEIGHT="26"/>
+                        <String ID="segment_11" CONTENT="et" HPOS="528" VPOS="59" WIDTH="16" HEIGHT="31" WC="0.8603">
+                            <Shape>
+                                <Polygon POINTS="528 64 529 90 544 90 544 59"/>
+                            </Shape>
+                            <Glyph ID="char_42" CONTENT="e" HPOS="528" VPOS="64" WIDTH="1" HEIGHT="26" GC="0.8674">
+                                <Shape>
+                                    <Polygon POINTS="528 64 529 90 529 90 528 64"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_43" CONTENT="t" HPOS="544" VPOS="59" WIDTH="0" HEIGHT="31" GC="0.8533">
+                                <Shape>
+                                    <Polygon POINTS="544 59 544 90 544 90 544 59"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_12" HPOS="554"  VPOS="55" WIDTH="5"  HEIGHT="35"/>
+                        <String ID="segment_13" CONTENT="finan" HPOS="569" VPOS="50" WIDTH="68" HEIGHT="40" WC="0.517">
+                            <Shape>
+                                <Polygon POINTS="569 51 569 90 637 90 637 57"/>
+                            </Shape>
+                            <Glyph ID="char_45" CONTENT="f" HPOS="569" VPOS="51" WIDTH="0" HEIGHT="39" GC="0.6451">
+                                <Shape>
+                                    <Polygon POINTS="569 51 569 90 569 90 569 51"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_46" CONTENT="i" HPOS="578" VPOS="53" WIDTH="0" HEIGHT="37" GC="0.5881">
+                                <Shape>
+                                    <Polygon POINTS="578 53 578 90 578 90 578 53"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_47" CONTENT="n" HPOS="598" VPOS="54" WIDTH="0" HEIGHT="36" GC="0.3877">
+                                <Shape>
+                                    <Polygon POINTS="598 54 598 90 598 90 598 54"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_48" CONTENT="a" HPOS="618" VPOS="50" WIDTH="0" HEIGHT="40" GC="0.6058">
+                                <Shape>
+                                    <Polygon POINTS="618 50 618 90 618 90 618 50"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_49" CONTENT="n" HPOS="637" VPOS="57" WIDTH="0" HEIGHT="33" GC="0.3582">
+                                <Shape>
+                                    <Polygon POINTS="637 57 637 90 637 90 637 57"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_e8adafb7-940f-41ea-9800-83f7d503d6fa" HPOS="98" VPOS="130" WIDTH="131" HEIGHT="39" BASELINE="100 158 229 149" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="100 158 100 169 229 162 229 149 225 130 98 137 100 158"/>
+                        </Shape>
+                        <String ID="segment_14" CONTENT="robed" HPOS="111" VPOS="130" WIDTH="110" HEIGHT="38" WC="0.4526">
+                            <Shape>
+                                <Polygon POINTS="111 136 113 168 221 162 218 130"/>
+                            </Shape>
+                            <Glyph ID="char_50" CONTENT="r" HPOS="111" VPOS="136" WIDTH="2" HEIGHT="32" GC="0.3122">
+                                <Shape>
+                                    <Polygon POINTS="111 136 113 168 113 168 111 136"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_51" CONTENT="o" HPOS="137" VPOS="135" WIDTH="3" HEIGHT="32" GC="0.4811">
+                                <Shape>
+                                    <Polygon POINTS="137 135 140 167 140 167 137 135"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_52" CONTENT="b" HPOS="188" VPOS="132" WIDTH="3" HEIGHT="32" GC="0.4492">
+                                <Shape>
+                                    <Polygon POINTS="188 132 191 164 191 164 188 132"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_53" CONTENT="e" HPOS="203" VPOS="131" WIDTH="3" HEIGHT="32" GC="0.5925">
+                                <Shape>
+                                    <Polygon POINTS="203 131 206 163 206 163 203 131"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_54" CONTENT="d" HPOS="218" VPOS="130" WIDTH="3" HEIGHT="32" GC="0.4279">
+                                <Shape>
+                                    <Polygon POINTS="218 130 221 162 221 162 218 130"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_3be95145-207f-4e91-8620-e8c589607766" HPOS="78" VPOS="157" WIDTH="236" HEIGHT="80" BASELINE="81 212 314 186" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="81 212 84 237 146 232 147 232 148 232 148 231 162 220 212 222 213 222 215 222 231 216 247 222 249 222 250 222 273 220 274 220 275 220 295 204 314 207 314 186 310 157 258 157 256 157 255 157 222 168 157 163 156 163 78 182 81 212"/>
+                        </Shape>
+                        <String ID="segment_15" CONTENT="Melehior" HPOS="89" VPOS="162" WIDTH="158" HEIGHT="74" WC="0.7429">
+                            <Shape>
+                                <Polygon POINTS="89 179 96 236 247 222 240 162"/>
+                            </Shape>
+                            <Glyph ID="char_55" CONTENT="M" HPOS="89" VPOS="179" WIDTH="7" HEIGHT="57" GC="0.8178">
+                                <Shape>
+                                    <Polygon POINTS="89 179 96 236 96 236 89 179"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_56" CONTENT="e" HPOS="137" VPOS="168" WIDTH="8" HEIGHT="64" GC="0.4569">
+                                <Shape>
+                                    <Polygon POINTS="137 168 145 232 145 232 137 168"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_57" CONTENT="l" HPOS="155" VPOS="163" WIDTH="6" HEIGHT="57" GC="0.8128">
+                                <Shape>
+                                    <Polygon POINTS="155 163 161 220 161 220 155 163"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_58" CONTENT="e" HPOS="167" VPOS="164" WIDTH="7" HEIGHT="56" GC="0.5513">
+                                <Shape>
+                                    <Polygon POINTS="167 164 174 220 174 220 167 164"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_59" CONTENT="h" HPOS="185" VPOS="165" WIDTH="7" HEIGHT="56" GC="0.7696">
+                                <Shape>
+                                    <Polygon POINTS="185 165 192 221 192 221 185 165"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_60" CONTENT="i" HPOS="211" VPOS="167" WIDTH="6" HEIGHT="54" GC="0.9103">
+                                <Shape>
+                                    <Polygon POINTS="211 167 217 221 217 221 211 167"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_61" CONTENT="o" HPOS="223" VPOS="168" WIDTH="5" HEIGHT="49" GC="0.705">
+                                <Shape>
+                                    <Polygon POINTS="223 168 228 217 228 217 223 168"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_62" CONTENT="r" HPOS="240" VPOS="162" WIDTH="7" HEIGHT="60" GC="0.92">
+                                <Shape>
+                                    <Polygon POINTS="240 162 247 222 247 222 240 162"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_16" HPOS="258"  VPOS="157" WIDTH="7"  HEIGHT="64"/>
+                        <String ID="segment_17" CONTENT="pi" HPOS="276" VPOS="157" WIDTH="31" HEIGHT="57" WC="0.7532">
+                            <Shape>
+                                <Polygon POINTS="276 157 282 214 307 206 301 157"/>
+                            </Shape>
+                            <Glyph ID="char_64" CONTENT="p" HPOS="276" VPOS="157" WIDTH="6" HEIGHT="57" GC="0.9724">
+                                <Shape>
+                                    <Polygon POINTS="276 157 282 214 282 214 276 157"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_65" CONTENT="i" HPOS="301" VPOS="157" WIDTH="6" HEIGHT="49" GC="0.5341">
+                                <Shape>
+                                    <Polygon POINTS="301 157 307 206 307 206 301 157"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_0ad0b3a8-43cc-4856-829e-0d9d2c07f2db" HPOS="259" VPOS="206" WIDTH="69" HEIGHT="44" BASELINE="259 237 328 237" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="259 237 259 250 328 250 328 237 327 206 259 211 259 237"/>
+                        </Shape>
+                        <String CONTENT=""/>
+                    </TextLine>
+
+                    <TextLine ID="_f1c2b9c7-cf1c-4736-a39c-5e0a6032f442" HPOS="333" VPOS="145" WIDTH="21" HEIGHT="57" BASELINE="337 183 354 182" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="337 183 339 202 354 197 354 182 351 147 333 145 337 183"/>
+                        </Shape>
+                        <String CONTENT=""/>
+                    </TextLine>
+
+                    <TextLine ID="_d6fa1853-6133-48ee-b6ff-da8fb439a0e6" HPOS="375" VPOS="82" WIDTH="263" HEIGHT="62" BASELINE="377 128 638 111" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="631 84 610 89 589 82 587 82 586 82 585 82 552 93 498 86 497 86 495 86 494 86 483 95 478 90 477 90 475 90 474 90 410 101 375 94 377 128 380 144 397 137 412 142 414 142 415 142 456 133 474 139 475 139 477 139 638 121 638 111 631 84"/>
+                        </Shape>
+                        <String ID="segment_18" CONTENT="sstell" HPOS="384" VPOS="95" WIDTH="61" HEIGHT="46" WC="0.6083">
+                            <Shape>
+                                <Polygon POINTS="384 96 387 141 445 135 442 95"/>
+                            </Shape>
+                            <Glyph ID="char_66" CONTENT="s" HPOS="384" VPOS="96" WIDTH="3" HEIGHT="45" GC="0.3595">
+                                <Shape>
+                                    <Polygon POINTS="384 96 387 141 387 141 384 96"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_67" CONTENT="s" HPOS="397" VPOS="98" WIDTH="3" HEIGHT="40" GC="0.5014">
+                                <Shape>
+                                    <Polygon POINTS="397 98 400 138 400 138 397 98"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_68" CONTENT="t" HPOS="406" VPOS="100" WIDTH="3" HEIGHT="41" GC="0.5327">
+                                <Shape>
+                                    <Polygon POINTS="406 100 409 141 409 141 406 100"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_69" CONTENT="e" HPOS="420" VPOS="99" WIDTH="3" HEIGHT="41" GC="0.8912">
+                                <Shape>
+                                    <Polygon POINTS="420 99 423 140 423 140 420 99"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_70" CONTENT="l" HPOS="433" VPOS="97" WIDTH="3" HEIGHT="40" GC="0.6288">
+                                <Shape>
+                                    <Polygon POINTS="433 97 436 137 436 137 433 97"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_71" CONTENT="l" HPOS="442" VPOS="95" WIDTH="3" HEIGHT="40" GC="0.7363">
+                                <Shape>
+                                    <Polygon POINTS="442 95 445 135 445 135 442 95"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_19" HPOS="456"  VPOS="92" WIDTH="7"  HEIGHT="43"/>
+                        <String ID="segment_20" CONTENT="tester" HPOS="473" VPOS="86" WIDTH="75" HEIGHT="53" WC="0.8327">
+                            <Shape>
+                                <Polygon POINTS="473 90 476 139 548 131 545 92"/>
+                            </Shape>
+                            <Glyph ID="char_73" CONTENT="t" HPOS="473" VPOS="90" WIDTH="3" HEIGHT="49" GC="0.9678">
+                                <Shape>
+                                    <Polygon POINTS="473 90 476 139 476 139 473 90"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_74" CONTENT="e" HPOS="491" VPOS="89" WIDTH="3" HEIGHT="48" GC="0.9138">
+                                <Shape>
+                                    <Polygon POINTS="491 89 494 137 494 137 491 89"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_75" CONTENT="s" HPOS="500" VPOS="86" WIDTH="8" HEIGHT="50" GC="0.8667">
+                                <Shape>
+                                    <Polygon POINTS="500 86 503 136 508 136 505 87"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_76" CONTENT="t" HPOS="518" VPOS="89" WIDTH="3" HEIGHT="45" GC="0.9646">
+                                <Shape>
+                                    <Polygon POINTS="518 89 521 134 521 134 518 89"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_77" CONTENT="e" HPOS="532" VPOS="90" WIDTH="3" HEIGHT="43" GC="0.8252">
+                                <Shape>
+                                    <Polygon POINTS="532 90 535 133 535 133 532 90"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_78" CONTENT="r" HPOS="545" VPOS="92" WIDTH="3" HEIGHT="39" GC="0.458">
+                                <Shape>
+                                    <Polygon POINTS="545 92 548 131 548 131 545 92"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_21" HPOS="554"  VPOS="92" WIDTH="3"  HEIGHT="38"/>
+                        <String ID="segment_22" CONTENT="suct" HPOS="563" VPOS="82" WIDTH="60" HEIGHT="47" WC="0.6513">
+                            <Shape>
+                                <Polygon POINTS="563 89 565 129 623 123 621 86"/>
+                            </Shape>
+                            <Glyph ID="char_80" CONTENT="s" HPOS="563" VPOS="89" WIDTH="2" HEIGHT="40" GC="0.8546">
+                                <Shape>
+                                    <Polygon POINTS="563 89 565 129 565 129 563 89"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_81" CONTENT="u" HPOS="584" VPOS="82" WIDTH="3" HEIGHT="45" GC="0.4746">
+                                <Shape>
+                                    <Polygon POINTS="584 82 587 127 587 127 584 82"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_82" CONTENT="c" HPOS="603" VPOS="87" WIDTH="2" HEIGHT="38" GC="0.4249">
+                                <Shape>
+                                    <Polygon POINTS="603 87 605 125 605 125 603 87"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_83" CONTENT="t" HPOS="621" VPOS="86" WIDTH="2" HEIGHT="37" GC="0.8511">
+                                <Shape>
+                                    <Polygon POINTS="621 86 623 123 623 123 621 86"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_f5429ab7-6e1c-49f6-98d2-b53a43663cc7" HPOS="396" VPOS="113" WIDTH="274" HEIGHT="79" BASELINE="400 176 560 155 670 152" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="620 113 608 114 604 114 556 129 516 123 514 123 513 123 478 137 464 126 463 126 461 126 460 126 425 129 424 129 422 129 422 130 421 130 411 143 396 144 400 176 401 192 436 189 438 189 439 189 454 177 490 181 492 181 558 167 595 174 596 174 670 162 670 152 664 115 643 120 620 113 620 113"/>
+                        </Shape>
+                        <String ID="segment_23" CONTENT="et" HPOS="400" VPOS="142" WIDTH="18" HEIGHT="49" WC="0.7359">
+                            <Shape>
+                                <Polygon POINTS="400 176 400 176 418 191 412 142"/>
+                            </Shape>
+                            <Glyph ID="char_84" CONTENT="e" HPOS="400" VPOS="176" WIDTH="0" HEIGHT="0" GC="0.7251">
+                                <Shape>
+                                    <Polygon POINTS="400 176 400 176 400 176 400 176"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_85" CONTENT="t" HPOS="412" VPOS="142" WIDTH="6" HEIGHT="49" GC="0.7466">
+                                <Shape>
+                                    <Polygon POINTS="412 142 418 191 418 191 412 142"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_24" HPOS="426"  VPOS="129" WIDTH="8"  HEIGHT="60"/>
+                        <String ID="segment_25" CONTENT="Duan" HPOS="437" VPOS="127" WIDTH="55" HEIGHT="58" WC="0.4492">
+                            <Shape>
+                                <Polygon POINTS="437 128 444 185 492 181 486 134"/>
+                            </Shape>
+                            <Glyph ID="char_87" CONTENT="D" HPOS="437" VPOS="128" WIDTH="7" HEIGHT="57" GC="0.1594">
+                                <Shape>
+                                    <Polygon POINTS="437 128 444 185 444 185 437 128"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_88" CONTENT="u" HPOS="453" VPOS="127" WIDTH="7" HEIGHT="51" GC="0.2013">
+                                <Shape>
+                                    <Polygon POINTS="453 127 460 178 460 178 453 127"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_89" CONTENT="a" HPOS="470" VPOS="130" WIDTH="6" HEIGHT="49" GC="0.6499">
+                                <Shape>
+                                    <Polygon POINTS="470 130 476 179 476 179 470 130"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_90" CONTENT="n" HPOS="486" VPOS="134" WIDTH="6" HEIGHT="47" GC="0.7861">
+                                <Shape>
+                                    <Polygon POINTS="486 134 492 181 492 181 486 134"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_26" HPOS="517"  VPOS="123" WIDTH="7"  HEIGHT="51"/>
+                        <String ID="segment_27" CONTENT="Nogl" HPOS="534" VPOS="117" WIDTH="63" HEIGHT="57" WC="0.5634">
+                            <Shape>
+                                <Polygon POINTS="534 126 540 171 597 174 596 117"/>
+                            </Shape>
+                            <Glyph ID="char_92" CONTENT="N" HPOS="534" VPOS="126" WIDTH="6" HEIGHT="45" GC="0.3153">
+                                <Shape>
+                                    <Polygon POINTS="534 126 540 171 540 171 534 126"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_93" CONTENT="o" HPOS="556" VPOS="129" WIDTH="5" HEIGHT="39" GC="0.8744">
+                                <Shape>
+                                    <Polygon POINTS="556 129 561 168 561 168 556 129"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_94" CONTENT="g" HPOS="575" VPOS="123" WIDTH="1" HEIGHT="47" GC="0.5839">
+                                <Shape>
+                                    <Polygon POINTS="575 123 576 170 576 170 575 123"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_95" CONTENT="l" HPOS="596" VPOS="117" WIDTH="1" HEIGHT="57" GC="0.4802">
+                                <Shape>
+                                    <Polygon POINTS="596 117 597 174 597 174 596 117"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_28" HPOS="607"  VPOS="114" WIDTH="1"  HEIGHT="58"/>
+                        <String ID="segment_29" CONTENT="Fras" HPOS="617" VPOS="113" WIDTH="39" HEIGHT="57" WC="0.7918">
+                            <Shape>
+                                <Polygon POINTS="617 113 618 170 656 164 655 117"/>
+                            </Shape>
+                            <Glyph ID="char_97" CONTENT="F" HPOS="617" VPOS="113" WIDTH="1" HEIGHT="57" GC="0.7963">
+                                <Shape>
+                                    <Polygon POINTS="617 113 618 170 618 170 617 113"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_98" CONTENT="r" HPOS="628" VPOS="115" WIDTH="1" HEIGHT="54" GC="0.9721">
+                                <Shape>
+                                    <Polygon POINTS="628 115 629 169 629 169 628 115"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_99" CONTENT="a" HPOS="644" VPOS="120" WIDTH="1" HEIGHT="46" GC="0.8437">
+                                <Shape>
+                                    <Polygon POINTS="644 120 645 166 645 166 644 120"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_100" CONTENT="s" HPOS="655" VPOS="117" WIDTH="1" HEIGHT="47" GC="0.5553">
+                                <Shape>
+                                    <Polygon POINTS="655 117 656 164 656 164 655 117"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_20c0bd50-2516-4e58-833b-31d43cdd0736" HPOS="56" VPOS="228" WIDTH="613" HEIGHT="91" BASELINE="59 306 201 299 426 276 580 270 669 272" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="59 306 60 319 79 311 139 315 140 315 142 315 143 315 154 306 164 315 166 315 167 315 168 315 245 309 246 309 265 299 297 306 298 306 299 306 300 306 302 306 314 299 336 304 337 304 338 304 339 304 341 304 341 302 349 295 392 300 394 300 395 300 396 300 416 289 534 289 534 287 536 287 537 287 547 280 590 286 591 286 669 281 669 272 665 235 629 232 628 232 626 232 599 240 561 228 560 228 558 228 557 228 556 228 540 242 489 230 488 230 487 230 346 240 344 240 343 240 328 253 307 245 305 245 304 245 303 245 302 245 285 255 245 246 244 246 242 246 241 246 241 247 222 265 180 261 178 261 177 261 176 261 163 269 125 261 124 261 123 261 122 261 104 274 56 274 59 306"/>
+                        </Shape>
+                        <String ID="segment_30" CONTENT="huio" HPOS="62" VPOS="263" WIDTH="74" HEIGHT="54" WC="0.6616">
+                            <Shape>
+                                <Polygon POINTS="62 274 65 317 136 315 133 263"/>
+                            </Shape>
+                            <Glyph ID="char_101" CONTENT="h" HPOS="62" VPOS="274" WIDTH="3" HEIGHT="43" GC="0.263">
+                                <Shape>
+                                    <Polygon POINTS="62 274 65 317 65 317 62 274"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_102" CONTENT="u" HPOS="90" VPOS="274" WIDTH="2" HEIGHT="38" GC="0.8865">
+                                <Shape>
+                                    <Polygon POINTS="90 274 92 312 92 312 90 274"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_103" CONTENT="i" HPOS="111" VPOS="269" WIDTH="2" HEIGHT="44" GC="0.7978">
+                                <Shape>
+                                    <Polygon POINTS="111 269 113 313 113 313 111 269"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_104" CONTENT="o" HPOS="133" VPOS="263" WIDTH="3" HEIGHT="52" GC="0.699">
+                                <Shape>
+                                    <Polygon POINTS="133 263 136 315 136 315 133 263"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_31" HPOS="160"  VPOS="267" WIDTH="9"  HEIGHT="48"/>
+                        <String ID="segment_32" CONTENT="contraferas" HPOS="177" VPOS="238" WIDTH="198" HEIGHT="76" WC="0.9073">
+                            <Shape>
+                                <Polygon POINTS="177 261 180 314 375 298 369 238"/>
+                            </Shape>
+                            <Glyph ID="char_106" CONTENT="c" HPOS="177" VPOS="261" WIDTH="3" HEIGHT="53" GC="0.8715">
+                                <Shape>
+                                    <Polygon POINTS="177 261 180 314 180 314 177 261"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_107" CONTENT="o" HPOS="198" VPOS="263" WIDTH="2" HEIGHT="49" GC="0.9915">
+                                <Shape>
+                                    <Polygon POINTS="198 263 200 312 200 312 198 263"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_108" CONTENT="n" HPOS="213" VPOS="264" WIDTH="5" HEIGHT="47" GC="0.9764">
+                                <Shape>
+                                    <Polygon POINTS="213 264 218 311 218 311 213 264"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_109" CONTENT="t" HPOS="233" VPOS="254" WIDTH="6" HEIGHT="55" GC="0.9927">
+                                <Shape>
+                                    <Polygon POINTS="233 254 239 309 239 309 233 254"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_110" CONTENT="r" HPOS="255" VPOS="248" WIDTH="5" HEIGHT="53" GC="0.9956">
+                                <Shape>
+                                    <Polygon POINTS="255 248 260 301 260 301 255 248"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_111" CONTENT="a" HPOS="271" VPOS="252" WIDTH="5" HEIGHT="50" GC="0.9877">
+                                <Shape>
+                                    <Polygon POINTS="271 252 276 302 276 302 271 252"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_112" CONTENT="f" HPOS="289" VPOS="253" WIDTH="5" HEIGHT="52" GC="0.828">
+                                <Shape>
+                                    <Polygon POINTS="289 253 294 305 294 305 289 253"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_113" CONTENT="e" HPOS="309" VPOS="246" WIDTH="5" HEIGHT="53" GC="0.993">
+                                <Shape>
+                                    <Polygon POINTS="309 246 314 299 314 299 309 246"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_114" CONTENT="r" HPOS="327" VPOS="253" WIDTH="5" HEIGHT="50" GC="0.9547">
+                                <Shape>
+                                    <Polygon POINTS="327 253 332 303 332 303 327 253"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_115" CONTENT="a" HPOS="347" VPOS="240" WIDTH="5" HEIGHT="55" GC="0.7464">
+                                <Shape>
+                                    <Polygon POINTS="347 240 352 295 352 295 347 240"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_116" CONTENT="s" HPOS="369" VPOS="238" WIDTH="6" HEIGHT="60" GC="0.6433">
+                                <Shape>
+                                    <Polygon POINTS="369 238 375 298 375 298 369 238"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_33" HPOS="412"  VPOS="235" WIDTH="11"  HEIGHT="54"/>
+                        <String ID="segment_34" CONTENT="Cospar" HPOS="431" VPOS="230" WIDTH="105" HEIGHT="59" WC="0.9002">
+                            <Shape>
+                                <Polygon POINTS="431 234 433 289 536 287 534 241"/>
+                            </Shape>
+                            <Glyph ID="char_118" CONTENT="C" HPOS="431" VPOS="234" WIDTH="2" HEIGHT="55" GC="0.9594">
+                                <Shape>
+                                    <Polygon POINTS="431 234 433 289 433 289 431 234"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_119" CONTENT="o" HPOS="447" VPOS="233" WIDTH="2" HEIGHT="56" GC="0.804">
+                                <Shape>
+                                    <Polygon POINTS="447 233 449 289 449 289 447 233"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_120" CONTENT="s" HPOS="469" VPOS="231" WIDTH="2" HEIGHT="58" GC="0.6661">
+                                <Shape>
+                                    <Polygon POINTS="469 231 471 289 471 289 469 231"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_121" CONTENT="p" HPOS="491" VPOS="230" WIDTH="2" HEIGHT="59" GC="0.9867">
+                                <Shape>
+                                    <Polygon POINTS="491 230 493 289 493 289 491 230"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_122" CONTENT="a" HPOS="512" VPOS="235" WIDTH="2" HEIGHT="54" GC="0.9941">
+                                <Shape>
+                                    <Polygon POINTS="512 235 514 289 514 289 512 235"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_123" CONTENT="r" HPOS="534" VPOS="241" WIDTH="2" HEIGHT="46" GC="0.991">
+                                <Shape>
+                                    <Polygon POINTS="534 241 536 287 536 287 534 241"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_35" HPOS="545"  VPOS="233" WIDTH="7"  HEIGHT="48"/>
+                        <String ID="segment_36" CONTENT="volham" HPOS="561" VPOS="228" WIDTH="95" HEIGHT="57" WC="0.7546">
+                            <Shape>
+                                <Polygon POINTS="561 228 563 282 655 282 656 234"/>
+                            </Shape>
+                            <Glyph ID="char_125" CONTENT="v" HPOS="561" VPOS="228" WIDTH="2" HEIGHT="54" GC="0.4891">
+                                <Shape>
+                                    <Polygon POINTS="561 228 563 282 563 282 561 228"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_126" CONTENT="o" HPOS="584" VPOS="236" WIDTH="1" HEIGHT="49" GC="0.9379">
+                                <Shape>
+                                    <Polygon POINTS="585 236 584 285 584 285 585 236"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_127" CONTENT="l" HPOS="606" VPOS="238" WIDTH="1" HEIGHT="47" GC="0.997">
+                                <Shape>
+                                    <Polygon POINTS="607 238 606 285 606 285 607 238"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_128" CONTENT="h" HPOS="622" VPOS="233" WIDTH="1" HEIGHT="51" GC="0.7124">
+                                <Shape>
+                                    <Polygon POINTS="623 233 622 284 622 284 623 233"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_129" CONTENT="a" HPOS="638" VPOS="233" WIDTH="1" HEIGHT="50" GC="0.8479">
+                                <Shape>
+                                    <Polygon POINTS="639 233 638 283 638 283 639 233"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_130" CONTENT="m" HPOS="655" VPOS="234" WIDTH="1" HEIGHT="48" GC="0.5431">
+                                <Shape>
+                                    <Polygon POINTS="656 234 655 282 655 282 656 234"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_2d16f2f4-5ce7-4527-9114-ddad2213e77b" HPOS="127" VPOS="286" WIDTH="244" HEIGHT="73" BASELINE="129 340 295 334 371 324" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="310 287 310 289 300 297 273 291 265 292 253 294 240 295 232 295 173 306 164 300 164 301 152 302 139 302 127 308 129 340 129 354 190 359 191 359 265 355 266 355 292 345 370 345 371 324 367 291 348 286 347 286 346 286 344 286 327 295 317 287 315 287 314 287 310 287"/>
+                        </Shape>
+                        <String ID="segment_37" CONTENT="Anna" HPOS="140" VPOS="300" WIDTH="70" HEIGHT="59" WC="0.6501">
+                            <Shape>
+                                <Polygon POINTS="140 302 142 355 210 358 208 300"/>
+                            </Shape>
+                            <Glyph ID="char_131" CONTENT="A" HPOS="140" VPOS="302" WIDTH="2" HEIGHT="53" GC="0.661">
+                                <Shape>
+                                    <Polygon POINTS="140 302 142 355 142 355 140 302"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_132" CONTENT="n" HPOS="157" VPOS="302" WIDTH="2" HEIGHT="54" GC="0.5943">
+                                <Shape>
+                                    <Polygon POINTS="157 302 159 356 159 356 157 302"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_133" CONTENT="n" HPOS="185" VPOS="304" WIDTH="2" HEIGHT="55" GC="0.4913">
+                                <Shape>
+                                    <Polygon POINTS="185 304 187 359 187 359 185 304"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_134" CONTENT="a" HPOS="208" VPOS="300" WIDTH="2" HEIGHT="58" GC="0.854">
+                                <Shape>
+                                    <Polygon POINTS="208 300 210 358 210 358 208 300"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_38" HPOS="230"  VPOS="295" WIDTH="8"  HEIGHT="62"/>
+                        <String ID="segment_39" CONTENT="Bamin" HPOS="252" VPOS="287" WIDTH="107" HEIGHT="69" WC="0.8245">
+                            <Shape>
+                                <Polygon POINTS="252 294 255 356 359 345 351 287"/>
+                            </Shape>
+                            <Glyph ID="char_136" CONTENT="B" HPOS="252" VPOS="294" WIDTH="3" HEIGHT="62" GC="0.8157">
+                                <Shape>
+                                    <Polygon POINTS="252 294 255 356 255 356 252 294"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_137" CONTENT="a" HPOS="281" VPOS="293" WIDTH="2" HEIGHT="55" GC="0.8841">
+                                <Shape>
+                                    <Polygon POINTS="281 293 283 348 283 348 281 293"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_138" CONTENT="m" HPOS="306" VPOS="293" WIDTH="6" HEIGHT="52" GC="0.8698">
+                                <Shape>
+                                    <Polygon POINTS="306 293 312 345 312 345 306 293"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_139" CONTENT="i" HPOS="339" VPOS="288" WIDTH="8" HEIGHT="57" GC="0.9628">
+                                <Shape>
+                                    <Polygon POINTS="339 288 347 345 347 345 339 288"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_140" CONTENT="n" HPOS="351" VPOS="287" WIDTH="8" HEIGHT="58" GC="0.5901">
+                                <Shape>
+                                    <Polygon POINTS="351 287 359 345 359 345 351 287"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_71858d02-15b6-4cf0-96c4-27773dfc81ad" HPOS="381" VPOS="271" WIDTH="238" HEIGHT="70" BASELINE="383 323 493 313 619 310" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="606 271 594 271 590 271 567 272 566 272 565 272 551 282 504 276 503 276 502 276 478 287 406 280 405 280 404 280 381 291 383 323 383 341 454 329 468 333 469 333 470 333 472 333 473 333 484 325 555 334 556 334 557 334 605 319 616 323 619 310 614 271 606 271"/>
+                        </Shape>
+                        <String ID="segment_40" CONTENT="Gosheimertes" HPOS="400" VPOS="271" WIDTH="200" HEIGHT="66" WC="0.8426">
+                            <Shape>
+                                <Polygon POINTS="400 282 405 337 600 321 599 271"/>
+                            </Shape>
+                            <Glyph ID="char_141" CONTENT="G" HPOS="400" VPOS="282" WIDTH="5" HEIGHT="55" GC="0.8605">
+                                <Shape>
+                                    <Polygon POINTS="400 282 405 337 405 337 400 282"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_142" CONTENT="o" HPOS="427" VPOS="282" WIDTH="5" HEIGHT="51" GC="0.9859">
+                                <Shape>
+                                    <Polygon POINTS="427 282 432 333 432 333 427 282"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_143" CONTENT="s" HPOS="438" VPOS="283" WIDTH="4" HEIGHT="48" GC="0.9525">
+                                <Shape>
+                                    <Polygon POINTS="438 283 442 331 442 331 438 283"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_144" CONTENT="h" HPOS="454" VPOS="285" WIDTH="4" HEIGHT="45" GC="0.769">
+                                <Shape>
+                                    <Polygon POINTS="454 285 458 330 458 330 454 285"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_145" CONTENT="e" HPOS="475" VPOS="287" WIDTH="4" HEIGHT="42" GC="0.9607">
+                                <Shape>
+                                    <Polygon POINTS="475 287 479 329 479 329 475 287"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_146" CONTENT="i" HPOS="493" VPOS="280" WIDTH="1" HEIGHT="46" GC="0.7007">
+                                <Shape>
+                                    <Polygon POINTS="493 280 494 326 494 326 493 280"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_147" CONTENT="m" HPOS="504" VPOS="276" WIDTH="1" HEIGHT="52" GC="0.8953">
+                                <Shape>
+                                    <Polygon POINTS="504 276 505 328 505 328 504 276"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_148" CONTENT="e" HPOS="530" VPOS="279" WIDTH="1" HEIGHT="52" GC="0.9465">
+                                <Shape>
+                                    <Polygon POINTS="530 279 531 331 531 331 530 279"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_149" CONTENT="r" HPOS="546" VPOS="281" WIDTH="1" HEIGHT="52" GC="0.5541">
+                                <Shape>
+                                    <Polygon POINTS="546 281 547 333 547 333 546 281"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_150" CONTENT="t" HPOS="567" VPOS="272" WIDTH="1" HEIGHT="59" GC="0.9028">
+                                <Shape>
+                                    <Polygon POINTS="567 272 568 331 568 331 567 272"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_151" CONTENT="e" HPOS="583" VPOS="271" WIDTH="1" HEIGHT="55" GC="0.7751">
+                                <Shape>
+                                    <Polygon POINTS="583 271 584 326 584 326 583 271"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_152" CONTENT="s" HPOS="599" VPOS="271" WIDTH="1" HEIGHT="50" GC="0.8079">
+                                <Shape>
+                                    <Polygon POINTS="599 271 600 321 600 321 599 271"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_f3185821-02bf-492d-9ea9-c2c328afced1" HPOS="79" VPOS="314" WIDTH="527" HEIGHT="87" BASELINE="83 383 361 369 606 346" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="83 383 83 401 211 401 212 401 268 384 298 394 299 394 300 394 302 394 303 394 303 393 304 393 312 383 346 379 395 388 396 388 472 370 519 379 521 379 522 379 523 379 545 364 606 363 606 346 601 314 562 324 511 320 509 320 508 320 507 320 507 321 497 329 453 324 451 324 450 324 449 324 425 339 347 338 346 338 344 338 317 348 244 350 231 343 230 343 229 343 227 343 226 343 196 354 172 345 171 345 169 345 114 353 79 349 83 383"/>
+                        </Shape>
+                        <String ID="segment_41" CONTENT="esstes" HPOS="91" VPOS="346" WIDTH="95" HEIGHT="55" WC="0.7158">
+                            <Shape>
+                                <Polygon POINTS="91 350 94 401 186 401 183 349"/>
+                            </Shape>
+                            <Glyph ID="char_153" CONTENT="e" HPOS="91" VPOS="350" WIDTH="3" HEIGHT="51" GC="0.3536">
+                                <Shape>
+                                    <Polygon POINTS="91 350 94 401 94 401 91 350"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_154" CONTENT="s" HPOS="116" VPOS="353" WIDTH="2" HEIGHT="48" GC="0.5443">
+                                <Shape>
+                                    <Polygon POINTS="116 353 118 401 118 401 116 353"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_155" CONTENT="s" HPOS="125" VPOS="351" WIDTH="3" HEIGHT="50" GC="0.6515">
+                                <Shape>
+                                    <Polygon POINTS="125 351 128 401 128 401 125 351"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_156" CONTENT="t" HPOS="144" VPOS="349" WIDTH="3" HEIGHT="52" GC="0.979">
+                                <Shape>
+                                    <Polygon POINTS="144 349 147 401 147 401 144 349"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_157" CONTENT="e" HPOS="163" VPOS="346" WIDTH="3" HEIGHT="55" GC="0.9952">
+                                <Shape>
+                                    <Polygon POINTS="163 346 166 401 166 401 163 346"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_158" CONTENT="s" HPOS="183" VPOS="349" WIDTH="3" HEIGHT="52" GC="0.7713">
+                                <Shape>
+                                    <Polygon POINTS="183 349 186 401 186 401 183 349"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_42" HPOS="198"  VPOS="352" WIDTH="7"  HEIGHT="49"/>
+                        <String ID="segment_43" CONTENT="sunt" HPOS="212" VPOS="343" WIDTH="70" HEIGHT="57" WC="0.9841">
+                            <Shape>
+                                <Polygon POINTS="212 348 215 400 282 389 280 349"/>
+                            </Shape>
+                            <Glyph ID="char_160" CONTENT="s" HPOS="212" VPOS="348" WIDTH="3" HEIGHT="52" GC="0.9677">
+                                <Shape>
+                                    <Polygon POINTS="212 348 215 400 215 400 212 348"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_161" CONTENT="u" HPOS="231" VPOS="343" WIDTH="3" HEIGHT="51" GC="0.9938">
+                                <Shape>
+                                    <Polygon POINTS="231 343 234 394 234 394 231 343"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_162" CONTENT="n" HPOS="256" VPOS="350" WIDTH="1" HEIGHT="37" GC="0.9862">
+                                <Shape>
+                                    <Polygon POINTS="256 350 257 387 257 387 256 350"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_163" CONTENT="t" HPOS="280" VPOS="349" WIDTH="2" HEIGHT="40" GC="0.9888">
+                                <Shape>
+                                    <Polygon POINTS="280 349 282 389 282 389 280 349"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_44" HPOS="295"  VPOS="348" WIDTH="7"  HEIGHT="46"/>
+                        <String ID="segment_45" CONTENT="michel" HPOS="309" VPOS="338" WIDTH="99" HEIGHT="50" WC="0.9299">
+                            <Shape>
+                                <Polygon POINTS="309 348 310 385 408 385 404 339"/>
+                            </Shape>
+                            <Glyph ID="char_165" CONTENT="m" HPOS="309" VPOS="348" WIDTH="1" HEIGHT="37" GC="0.9154">
+                                <Shape>
+                                    <Polygon POINTS="309 348 310 385 310 385 309 348"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_166" CONTENT="i" HPOS="342" VPOS="339" WIDTH="2" HEIGHT="40" GC="0.9875">
+                                <Shape>
+                                    <Polygon POINTS="342 339 344 379 344 379 342 339"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_167" CONTENT="c" HPOS="352" VPOS="338" WIDTH="2" HEIGHT="43" GC="0.7315">
+                                <Shape>
+                                    <Polygon POINTS="352 338 354 381 354 381 352 338"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_168" CONTENT="h" HPOS="365" VPOS="338" WIDTH="4" HEIGHT="45" GC="0.9605">
+                                <Shape>
+                                    <Polygon POINTS="365 338 369 383 369 383 365 338"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_169" CONTENT="e" HPOS="389" VPOS="339" WIDTH="5" HEIGHT="49" GC="0.9904">
+                                <Shape>
+                                    <Polygon POINTS="389 339 394 388 394 388 389 339"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_170" CONTENT="l" HPOS="404" VPOS="339" WIDTH="4" HEIGHT="46" GC="0.994">
+                                <Shape>
+                                    <Polygon POINTS="404 339 408 385 408 385 404 339"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_46" HPOS="423"  VPOS="337" WIDTH="9"  HEIGHT="44"/>
+                        <String ID="segment_47" CONTENT="lindor" HPOS="446" VPOS="321" WIDTH="96" HEIGHT="56" WC="0.9403">
+                            <Shape>
+                                <Polygon POINTS="446 326 451 375 542 366 538 322"/>
+                            </Shape>
+                            <Glyph ID="char_172" CONTENT="l" HPOS="446" VPOS="326" WIDTH="5" HEIGHT="49" GC="0.8157">
+                                <Shape>
+                                    <Polygon POINTS="446 326 451 375 451 375 446 326"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_173" CONTENT="i" HPOS="461" VPOS="325" WIDTH="4" HEIGHT="47" GC="0.9932">
+                                <Shape>
+                                    <Polygon POINTS="461 325 465 372 465 372 461 325"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_174" CONTENT="n" HPOS="480" VPOS="327" WIDTH="5" HEIGHT="45" GC="0.9871">
+                                <Shape>
+                                    <Polygon POINTS="480 327 485 372 485 372 480 327"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_175" CONTENT="d" HPOS="504" VPOS="323" WIDTH="5" HEIGHT="54" GC="0.997">
+                                <Shape>
+                                    <Polygon POINTS="504 323 509 377 509 377 504 323"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_176" CONTENT="o" HPOS="524" VPOS="321" WIDTH="5" HEIGHT="54" GC="0.8519">
+                                <Shape>
+                                    <Polygon POINTS="524 321 529 375 529 375 524 321"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_177" CONTENT="r" HPOS="538" VPOS="322" WIDTH="4" HEIGHT="44" GC="0.9967">
+                                <Shape>
+                                    <Polygon POINTS="538 322 542 366 542 366 538 322"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_48" HPOS="558"  VPOS="324" WIDTH="8"  HEIGHT="40"/>
+                        <String ID="segment_49" CONTENT="et" HPOS="577" VPOS="317" WIDTH="18" HEIGHT="46" WC="0.8363">
+                            <Shape>
+                                <Polygon POINTS="577 320 581 363 595 363 591 317"/>
+                            </Shape>
+                            <Glyph ID="char_179" CONTENT="e" HPOS="577" VPOS="320" WIDTH="4" HEIGHT="43" GC="0.8444">
+                                <Shape>
+                                    <Polygon POINTS="577 320 581 363 581 363 577 320"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_180" CONTENT="t" HPOS="591" VPOS="317" WIDTH="4" HEIGHT="46" GC="0.8281">
+                                <Shape>
+                                    <Polygon POINTS="591 317 595 363 595 363 591 317"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_9a007e8a-3914-4a31-a8b5-980c67b0d683" HPOS="76" VPOS="383" WIDTH="211" HEIGHT="74" BASELINE="79 434 287 419" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="79 434 80 457 112 457 113 457 149 442 244 447 245 447 246 447 247 447 247 446 249 446 258 434 287 431 287 419 281 383 211 388 210 388 176 406 162 394 161 394 159 394 158 394 157 394 156 394 138 409 76 409 79 434"/>
+                        </Shape>
+                        <String ID="segment_50" CONTENT="sarlt" HPOS="79" VPOS="388" WIDTH="136" HEIGHT="69" WC="0.6074">
+                            <Shape>
+                                <Polygon POINTS="79 434 79 434 215 445 211 388"/>
+                            </Shape>
+                            <Glyph ID="char_181" CONTENT="s" HPOS="79" VPOS="434" WIDTH="0" HEIGHT="0" GC="0.2118">
+                                <Shape>
+                                    <Polygon POINTS="79 434 79 434 79 434 79 434"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_182" CONTENT="a" HPOS="99" VPOS="409" WIDTH="4" HEIGHT="48" GC="0.8388">
+                                <Shape>
+                                    <Polygon POINTS="99 409 103 457 103 457 99 409"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_183" CONTENT="r" HPOS="120" VPOS="409" WIDTH="3" HEIGHT="44" GC="0.7604">
+                                <Shape>
+                                    <Polygon POINTS="120 409 123 453 123 453 120 409"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_184" CONTENT="l" HPOS="191" VPOS="398" WIDTH="3" HEIGHT="46" GC="0.7346">
+                                <Shape>
+                                    <Polygon POINTS="191 398 194 444 194 444 191 398"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_185" CONTENT="t" HPOS="211" VPOS="388" WIDTH="4" HEIGHT="57" GC="0.4916">
+                                <Shape>
+                                    <Polygon POINTS="211 388 215 445 215 445 211 388"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_51" HPOS="227"  VPOS="386" WIDTH="10"  HEIGHT="61"/>
+                        <String ID="segment_52" CONTENT="ve" HPOS="249" VPOS="383" WIDTH="30" HEIGHT="58" WC="0.3727">
+                            <Shape>
+                                <Polygon POINTS="249 385 253 441 279 432 276 383"/>
+                            </Shape>
+                            <Glyph ID="char_187" CONTENT="v" HPOS="249" VPOS="385" WIDTH="4" HEIGHT="56" GC="0.271">
+                                <Shape>
+                                    <Polygon POINTS="249 385 253 441 253 441 249 385"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_188" CONTENT="e" HPOS="276" VPOS="383" WIDTH="3" HEIGHT="49" GC="0.4744">
+                                <Shape>
+                                    <Polygon POINTS="276 383 279 432 279 432 276 383"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_06666212-1874-4bd2-8098-f14430c4ff80" HPOS="287" VPOS="426" WIDTH="107" HEIGHT="60" BASELINE="289 462 394 457" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="289 462 289 473 314 473 349 486 351 486 352 486 394 482 394 457 390 426 287 437 289 462"/>
+                        </Shape>
+                        <String ID="segment_53" CONTENT="eousta" HPOS="289" VPOS="428" WIDTH="89" HEIGHT="57" WC="0.5748">
+                            <Shape>
+                                <Polygon POINTS="289 462 289 462 378 484 375 428"/>
+                            </Shape>
+                            <Glyph ID="char_189" CONTENT="e" HPOS="289" VPOS="462" WIDTH="0" HEIGHT="0" GC="0.1696">
+                                <Shape>
+                                    <Polygon POINTS="289 462 289 462 289 462 289 462"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_190" CONTENT="o" HPOS="298" VPOS="436" WIDTH="2" HEIGHT="37" GC="0.6434">
+                                <Shape>
+                                    <Polygon POINTS="298 436 300 473 300 473 298 436"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_191" CONTENT="u" HPOS="317" VPOS="434" WIDTH="2" HEIGHT="41" GC="0.4111">
+                                <Shape>
+                                    <Polygon POINTS="317 434 319 475 319 475 317 434"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_192" CONTENT="s" HPOS="337" VPOS="432" WIDTH="2" HEIGHT="50" GC="0.9398">
+                                <Shape>
+                                    <Polygon POINTS="337 432 339 482 339 482 337 432"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_193" CONTENT="t" HPOS="361" VPOS="429" WIDTH="2" HEIGHT="56" GC="0.9568">
+                                <Shape>
+                                    <Polygon POINTS="361 429 363 485 363 485 361 429"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_194" CONTENT="a" HPOS="375" VPOS="428" WIDTH="3" HEIGHT="56" GC="0.328">
+                                <Shape>
+                                    <Polygon POINTS="375 428 378 484 378 484 375 428"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_ec8a869a-13cf-478f-8cb5-55dcaec512e7" HPOS="41" VPOS="507" WIDTH="281" HEIGHT="60" BASELINE="44 546 222 538 322 526" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="44 546 45 567 142 550 186 558 187 558 278 541 302 548 303 548 304 548 305 548 322 538 322 526 319 510 239 514 221 507 220 507 219 507 117 524 41 524 44 546"/>
+                        </Shape>
+                        <String ID="segment_54" CONTENT="o" HPOS="52" VPOS="524" WIDTH="2" HEIGHT="41" WC="0.3213">
+                            <Shape>
+                                <Polygon POINTS="52 524 54 565 54 565 52 524"/>
+                            </Shape>
+                            <Glyph ID="char_195" CONTENT="o" HPOS="52" VPOS="524" WIDTH="2" HEIGHT="41" GC="0.3213">
+                                <Shape>
+                                    <Polygon POINTS="52 524 54 565 54 565 52 524"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_55" HPOS="77"  VPOS="524" WIDTH="6"  HEIGHT="37"/>
+                        <String ID="segment_56" CONTENT="huig" HPOS="94" VPOS="517" WIDTH="65" HEIGHT="41" WC="0.6797">
+                            <Shape>
+                                <Polygon POINTS="94 524 96 558 159 553 158 517"/>
+                            </Shape>
+                            <Glyph ID="char_197" CONTENT="h" HPOS="94" VPOS="524" WIDTH="2" HEIGHT="34" GC="0.8573">
+                                <Shape>
+                                    <Polygon POINTS="94 524 96 558 96 558 94 524"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_198" CONTENT="u" HPOS="115" VPOS="524" WIDTH="1" HEIGHT="30" GC="0.9094">
+                                <Shape>
+                                    <Polygon POINTS="115 524 116 554 116 554 115 524"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_199" CONTENT="i" HPOS="137" VPOS="521" WIDTH="1" HEIGHT="30" GC="0.5931">
+                                <Shape>
+                                    <Polygon POINTS="137 521 138 551 138 551 137 521"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_200" CONTENT="g" HPOS="158" VPOS="517" WIDTH="1" HEIGHT="36" GC="0.3589">
+                                <Shape>
+                                    <Polygon POINTS="158 517 159 553 159 553 158 517"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_57" HPOS="183"  VPOS="513" WIDTH="2"  HEIGHT="45"/>
+                        <String ID="segment_58" CONTENT="ceniune" HPOS="201" VPOS="507" WIDTH="108" HEIGHT="48" WC="0.5607">
+                            <Shape>
+                                <Polygon POINTS="201 510 203 555 309 545 305 511"/>
+                            </Shape>
+                            <Glyph ID="char_202" CONTENT="c" HPOS="201" VPOS="510" WIDTH="2" HEIGHT="45" GC="0.5227">
+                                <Shape>
+                                    <Polygon POINTS="201 510 203 555 203 555 201 510"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_203" CONTENT="e" HPOS="217" VPOS="507" WIDTH="2" HEIGHT="45" GC="0.5006">
+                                <Shape>
+                                    <Polygon POINTS="217 507 219 552 219 552 217 507"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_204" CONTENT="n" HPOS="233" VPOS="512" WIDTH="4" HEIGHT="37" GC="0.6285">
+                                <Shape>
+                                    <Polygon POINTS="233 512 237 549 237 549 233 512"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_205" CONTENT="i" HPOS="254" VPOS="513" WIDTH="4" HEIGHT="32" GC="0.5323">
+                                <Shape>
+                                    <Polygon POINTS="254 513 258 545 258 545 254 513"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_206" CONTENT="u" HPOS="271" VPOS="512" WIDTH="4" HEIGHT="30" GC="0.4303">
+                                <Shape>
+                                    <Polygon POINTS="271 512 275 542 275 542 271 512"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_207" CONTENT="n" HPOS="288" VPOS="512" WIDTH="4" HEIGHT="33" GC="0.5511">
+                                <Shape>
+                                    <Polygon POINTS="288 512 292 545 292 545 288 512"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_208" CONTENT="e" HPOS="305" VPOS="511" WIDTH="4" HEIGHT="34" GC="0.7591">
+                                <Shape>
+                                    <Polygon POINTS="305 511 309 545 309 545 305 511"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_874b296a-c398-4d9c-be97-40f18ad2b5d1" HPOS="91" VPOS="541" WIDTH="125" HEIGHT="66" BASELINE="94 589 216 583" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="94 589 94 597 124 594 163 607 164 607 166 607 167 607 216 592 216 583 211 541 164 551 142 544 140 544 139 544 91 553 94 589"/>
+                        </Shape>
+                        <String ID="segment_59" CONTENT="sser," HPOS="109" VPOS="545" WIDTH="65" HEIGHT="60" WC="0.7201">
+                            <Shape>
+                                <Polygon POINTS="109 550 111 595 174 605 171 549"/>
+                            </Shape>
+                            <Glyph ID="char_209" CONTENT="s" HPOS="109" VPOS="550" WIDTH="2" HEIGHT="45" GC="0.557">
+                                <Shape>
+                                    <Polygon POINTS="109 550 111 595 111 595 109 550"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_210" CONTENT="s" HPOS="121" VPOS="547" WIDTH="2" HEIGHT="47" GC="0.3344">
+                                <Shape>
+                                    <Polygon POINTS="121 547 123 594 123 594 121 547"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_211" CONTENT="e" HPOS="132" VPOS="545" WIDTH="2" HEIGHT="52" GC="0.99">
+                                <Shape>
+                                    <Polygon POINTS="132 545 134 597 134 597 132 545"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_212" CONTENT="r" HPOS="149" VPOS="546" WIDTH="3" HEIGHT="57" GC="0.9695">
+                                <Shape>
+                                    <Polygon POINTS="149 546 152 603 152 603 149 546"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_213" CONTENT="," HPOS="171" VPOS="549" WIDTH="3" HEIGHT="56" GC="0.7497">
+                                <Shape>
+                                    <Polygon POINTS="171 549 174 605 174 605 171 549"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_60" HPOS="177"  VPOS="547" WIDTH="9"  HEIGHT="56"/>
+                        <String ID="segment_61" CONTENT="et" HPOS="194" VPOS="542" WIDTH="13" HEIGHT="56" WC="0.7088">
+                            <Shape>
+                                <Polygon POINTS="194 545 197 598 207 595 205 542"/>
+                            </Shape>
+                            <Glyph ID="char_215" CONTENT="e" HPOS="194" VPOS="545" WIDTH="3" HEIGHT="53" GC="0.9347">
+                                <Shape>
+                                    <Polygon POINTS="194 545 197 598 197 598 194 545"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_216" CONTENT="t" HPOS="205" VPOS="542" WIDTH="2" HEIGHT="53" GC="0.483">
+                                <Shape>
+                                    <Polygon POINTS="205 542 207 595 207 595 205 542"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_1899b9f0-6399-4481-a86e-46b93ab83a9e" HPOS="74" VPOS="609" WIDTH="126" HEIGHT="43" BASELINE="75 639 200 636" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="75 639 75 652 200 648 200 636 198 617 186 609 185 609 183 609 158 609 157 609 156 609 154 609 154 611 143 619 74 617 75 639"/>
+                        </Shape>
+                        <String ID="segment_62" CONTENT="silia" HPOS="81" VPOS="615" WIDTH="68" HEIGHT="37" WC="0.7757">
+                            <Shape>
+                                <Polygon POINTS="81 617 82 652 149 650 148 615"/>
+                            </Shape>
+                            <Glyph ID="char_217" CONTENT="s" HPOS="81" VPOS="617" WIDTH="1" HEIGHT="35" GC="0.4245">
+                                <Shape>
+                                    <Polygon POINTS="81 617 82 652 82 652 81 617"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_218" CONTENT="i" HPOS="99" VPOS="618" WIDTH="1" HEIGHT="33" GC="0.9837">
+                                <Shape>
+                                    <Polygon POINTS="99 618 100 651 100 651 99 618"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_219" CONTENT="l" HPOS="117" VPOS="618" WIDTH="0" HEIGHT="33" GC="0.6536">
+                                <Shape>
+                                    <Polygon POINTS="117 618 117 651 117 651 117 618"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_220" CONTENT="i" HPOS="131" VPOS="619" WIDTH="0" HEIGHT="31" GC="0.86">
+                                <Shape>
+                                    <Polygon POINTS="131 619 131 650 131 650 131 619"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_221" CONTENT="a" HPOS="148" VPOS="615" WIDTH="1" HEIGHT="35" GC="0.9568">
+                                <Shape>
+                                    <Polygon POINTS="148 615 149 650 149 650 148 615"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_63" HPOS="180"  VPOS="609" WIDTH="1"  HEIGHT="40"/>
+                    </TextLine>
+
+                    <TextLine ID="_cb2f040e-7f38-4f6a-b7e7-77696444df85" HPOS="287" VPOS="534" WIDTH="16" HEIGHT="44" BASELINE="290 569 303 568" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="290 578 303 577 303 568 298 534 287 534 290 569 290 578"/>
+                        </Shape>
+                        <String CONTENT=""/>
+                    </TextLine>
+
+                    <TextLine ID="_7e0e78c5-099b-4836-9c97-288529aa03cc" HPOS="354" VPOS="463" WIDTH="280" HEIGHT="72" BASELINE="357 515 474 502 634 496" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="357 515 358 535 399 525 453 530 454 530 455 530 493 517 541 524 542 524 634 507 634 496 631 471 568 463 567 463 566 463 565 463 565 465 552 476 484 479 468 467 467 467 465 467 464 467 419 470 417 470 416 470 416 471 409 479 400 471 399 471 397 471 396 471 376 472 375 472 354 481 357 515"/>
+                        </Shape>
+                        <String ID="segment_64" CONTENT="suat" HPOS="359" VPOS="471" WIDTH="61" HEIGHT="62" WC="0.8901">
+                            <Shape>
+                                <Polygon POINTS="359 479 365 533 420 527 414 474"/>
+                            </Shape>
+                            <Glyph ID="char_223" CONTENT="s" HPOS="359" VPOS="479" WIDTH="6" HEIGHT="54" GC="0.8954">
+                                <Shape>
+                                    <Polygon POINTS="359 479 365 533 365 533 359 479"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_224" CONTENT="u" HPOS="374" VPOS="472" WIDTH="7" HEIGHT="57" GC="0.9559">
+                                <Shape>
+                                    <Polygon POINTS="374 472 381 529 381 529 374 472"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_225" CONTENT="a" HPOS="397" VPOS="471" WIDTH="6" HEIGHT="54" GC="0.8412">
+                                <Shape>
+                                    <Polygon POINTS="397 471 403 525 403 525 397 471"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_226" CONTENT="t" HPOS="414" VPOS="474" WIDTH="6" HEIGHT="53" GC="0.868">
+                                <Shape>
+                                    <Polygon POINTS="414 474 420 527 420 527 414 474"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_65" HPOS="430"  VPOS="469" WIDTH="13"  HEIGHT="60"/>
+                        <String ID="segment_66" CONTENT="Iuan" HPOS="447" VPOS="468" WIDTH="66" HEIGHT="62" WC="0.762">
+                            <Shape>
+                                <Polygon POINTS="447 468 454 530 513 520 511 478"/>
+                            </Shape>
+                            <Glyph ID="char_228" CONTENT="I" HPOS="447" VPOS="468" WIDTH="7" HEIGHT="62" GC="0.6758">
+                                <Shape>
+                                    <Polygon POINTS="447 468 454 530 454 530 447 468"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_229" CONTENT="u" HPOS="470" VPOS="468" WIDTH="6" HEIGHT="55" GC="0.9333">
+                                <Shape>
+                                    <Polygon POINTS="470 468 476 523 476 523 470 468"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_230" CONTENT="a" HPOS="489" VPOS="479" WIDTH="2" HEIGHT="39" GC="0.8134">
+                                <Shape>
+                                    <Polygon POINTS="489 479 491 518 491 518 489 479"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_231" CONTENT="n" HPOS="511" VPOS="478" WIDTH="2" HEIGHT="42" GC="0.6254">
+                                <Shape>
+                                    <Polygon POINTS="511 478 513 520 513 520 511 478"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_67" HPOS="539"  VPOS="477" WIDTH="2"  HEIGHT="47"/>
+                        <String ID="segment_68" CONTENT="Rira" HPOS="556" VPOS="464" WIDTH="58" HEIGHT="57" WC="0.4479">
+                            <Shape>
+                                <Polygon POINTS="556 472 558 521 614 511 612 469"/>
+                            </Shape>
+                            <Glyph ID="char_233" CONTENT="R" HPOS="556" VPOS="472" WIDTH="2" HEIGHT="49" GC="0.369">
+                                <Shape>
+                                    <Polygon POINTS="556 472 558 521 558 521 556 472"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_234" CONTENT="i" HPOS="578" VPOS="464" WIDTH="2" HEIGHT="53" GC="0.7286">
+                                <Shape>
+                                    <Polygon POINTS="578 464 580 517 580 517 578 464"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_235" CONTENT="r" HPOS="595" VPOS="466" WIDTH="2" HEIGHT="48" GC="0.3919">
+                                <Shape>
+                                    <Polygon POINTS="595 466 597 514 597 514 595 466"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_236" CONTENT="a" HPOS="612" VPOS="469" WIDTH="2" HEIGHT="42" GC="0.3022">
+                                <Shape>
+                                    <Polygon POINTS="612 469 614 511 614 511 612 469"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_65ba7957-6251-4aaf-be8a-4171bc90621f" HPOS="303" VPOS="570" WIDTH="91" HEIGHT="61" BASELINE="309 607 391 594" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="309 607 313 631 394 618 391 594 385 572 347 582 324 570 323 570 322 570 303 573 309 607"/>
+                        </Shape>
+                        <String CONTENT=""/>
+                    </TextLine>
+
+                    <TextLine ID="_4f9848ca-2f77-4fb6-bbe4-5588aba0dd49" HPOS="217" VPOS="627" WIDTH="163" HEIGHT="64" BASELINE="222 680 378 658" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="222 680 224 691 279 691 280 691 323 676 339 682 341 682 342 682 343 682 380 668 378 658 372 627 339 631 338 631 337 631 318 643 304 638 303 638 302 638 300 638 264 651 217 651 222 680"/>
+                        </Shape>
+                        <String ID="segment_69" CONTENT="enmair," HPOS="222" VPOS="630" WIDTH="131" HEIGHT="61" WC="0.9216">
+                            <Shape>
+                                <Polygon POINTS="222 651 228 691 353 678 346 630"/>
+                            </Shape>
+                            <Glyph ID="char_237" CONTENT="e" HPOS="222" VPOS="651" WIDTH="6" HEIGHT="40" GC="0.9139">
+                                <Shape>
+                                    <Polygon POINTS="222 651 228 691 228 691 222 651"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_238" CONTENT="n" HPOS="236" VPOS="651" WIDTH="6" HEIGHT="40" GC="0.7082">
+                                <Shape>
+                                    <Polygon POINTS="236 651 242 691 242 691 236 651"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_239" CONTENT="m" HPOS="258" VPOS="651" WIDTH="6" HEIGHT="40" GC="0.9899">
+                                <Shape>
+                                    <Polygon POINTS="258 651 264 691 264 691 258 651"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_240" CONTENT="a" HPOS="297" VPOS="639" WIDTH="6" HEIGHT="44" GC="0.9484">
+                                <Shape>
+                                    <Polygon POINTS="297 639 303 683 303 683 297 639"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_241" CONTENT="i" HPOS="311" VPOS="641" WIDTH="6" HEIGHT="37" GC="0.9924">
+                                <Shape>
+                                    <Polygon POINTS="311 641 317 678 317 678 311 641"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_242" CONTENT="r" HPOS="324" VPOS="639" WIDTH="6" HEIGHT="40" GC="0.9485">
+                                <Shape>
+                                    <Polygon POINTS="324 639 330 679 330 679 324 639"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_243" CONTENT="," HPOS="346" VPOS="630" WIDTH="7" HEIGHT="48" GC="0.9495">
+                                <Shape>
+                                    <Polygon POINTS="346 630 353 678 353 678 346 630"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_d02c83bc-cb32-4f38-8405-029e3e85ef0c" HPOS="395" VPOS="512" WIDTH="221" HEIGHT="46" BASELINE="397 545 616 533" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="397 545 397 558 501 558 502 558 503 558 503 556 512 549 570 554 571 554 616 543 616 533 613 512 395 517 397 545"/>
+                        </Shape>
+                        <String ID="segment_70" CONTENT="vax:" HPOS="403" VPOS="515" WIDTH="60" HEIGHT="43" WC="0.6319">
+                            <Shape>
+                                <Polygon POINTS="403 517 406 558 463 558 460 515"/>
+                            </Shape>
+                            <Glyph ID="char_244" CONTENT="v" HPOS="403" VPOS="517" WIDTH="3" HEIGHT="41" GC="0.6465">
+                                <Shape>
+                                    <Polygon POINTS="403 517 406 558 406 558 403 517"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_245" CONTENT="a" HPOS="423" VPOS="516" WIDTH="3" HEIGHT="42" GC="0.6094">
+                                <Shape>
+                                    <Polygon POINTS="423 516 426 558 426 558 423 516"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_246" CONTENT="x" HPOS="443" VPOS="516" WIDTH="3" HEIGHT="42" GC="0.4175">
+                                <Shape>
+                                    <Polygon POINTS="443 516 446 558 446 558 443 516"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_247" CONTENT=":" HPOS="460" VPOS="515" WIDTH="3" HEIGHT="43" GC="0.8544">
+                                <Shape>
+                                    <Polygon POINTS="460 515 463 558 463 558 460 515"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_71" HPOS="468"  VPOS="515" WIDTH="3"  HEIGHT="43"/>
+                        <String ID="segment_72" CONTENT="merten" HPOS="484" VPOS="512" WIDTH="115" HEIGHT="46" WC="0.8598">
+                            <Shape>
+                                <Polygon POINTS="484 515 487 558 599 547 598 512"/>
+                            </Shape>
+                            <Glyph ID="char_249" CONTENT="m" HPOS="484" VPOS="515" WIDTH="3" HEIGHT="43" GC="0.9368">
+                                <Shape>
+                                    <Polygon POINTS="484 515 487 558 487 558 484 515"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_250" CONTENT="e" HPOS="516" VPOS="514" WIDTH="2" HEIGHT="36" GC="0.9894">
+                                <Shape>
+                                    <Polygon POINTS="516 514 518 550 518 550 516 514"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_251" CONTENT="r" HPOS="536" VPOS="514" WIDTH="3" HEIGHT="37" GC="0.7929">
+                                <Shape>
+                                    <Polygon POINTS="536 514 539 551 539 551 536 514"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_252" CONTENT="t" HPOS="561" VPOS="513" WIDTH="2" HEIGHT="40" GC="0.9917">
+                                <Shape>
+                                    <Polygon POINTS="561 513 563 553 563 553 561 513"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_253" CONTENT="e" HPOS="586" VPOS="513" WIDTH="2" HEIGHT="37" GC="0.9849">
+                                <Shape>
+                                    <Polygon POINTS="586 513 588 550 588 550 586 513"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_254" CONTENT="n" HPOS="598" VPOS="512" WIDTH="1" HEIGHT="35" GC="0.4633">
+                                <Shape>
+                                    <Polygon POINTS="598 512 599 547 599 547 598 512"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_9d121440-38ad-4e6f-b424-8d696bf9260a" HPOS="439" VPOS="533" WIDTH="218" HEIGHT="67" BASELINE="443 584 657 568" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="443 584 443 598 490 600 492 600 493 600 494 600 511 589 557 595 558 595 560 595 561 595 576 584 590 589 591 589 592 589 657 578 657 568 653 533 439 549 443 584"/>
+                        </Shape>
+                        <String ID="segment_73" CONTENT="tet" HPOS="443" VPOS="547" WIDTH="25" HEIGHT="52" WC="0.5339">
+                            <Shape>
+                                <Polygon POINTS="443 584 443 584 468 599 464 547"/>
+                            </Shape>
+                            <Glyph ID="char_255" CONTENT="t" HPOS="443" VPOS="584" WIDTH="0" HEIGHT="0" GC="0.4248">
+                                <Shape>
+                                    <Polygon POINTS="443 584 443 584 443 584 443 584"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_256" CONTENT="e" HPOS="454" VPOS="548" WIDTH="4" HEIGHT="51" GC="0.7263">
+                                <Shape>
+                                    <Polygon POINTS="454 548 458 599 458 599 454 548"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_257" CONTENT="t" HPOS="464" VPOS="547" WIDTH="4" HEIGHT="52" GC="0.4505">
+                                <Shape>
+                                    <Polygon POINTS="464 547 468 599 468 599 464 547"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_74" HPOS="478"  VPOS="546" WIDTH="9"  HEIGHT="54"/>
+                        <String ID="segment_75" CONTENT="sut" HPOS="487" VPOS="543" WIDTH="38" HEIGHT="57" WC="0.8388">
+                            <Shape>
+                                <Polygon POINTS="487 545 491 600 525 591 521 543"/>
+                            </Shape>
+                            <Glyph ID="char_259" CONTENT="s" HPOS="487" VPOS="545" WIDTH="4" HEIGHT="55" GC="0.922">
+                                <Shape>
+                                    <Polygon POINTS="487 545 491 600 491 600 487 545"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_260" CONTENT="u" HPOS="502" VPOS="544" WIDTH="4" HEIGHT="48" GC="0.9006">
+                                <Shape>
+                                    <Polygon POINTS="502 544 506 592 506 592 502 544"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_261" CONTENT="t" HPOS="521" VPOS="543" WIDTH="4" HEIGHT="48" GC="0.6939">
+                                <Shape>
+                                    <Polygon POINTS="521 543 525 591 525 591 521 543"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_76" HPOS="535"  VPOS="541" WIDTH="9"  HEIGHT="52"/>
+                        <String ID="segment_77" CONTENT="prelet" HPOS="549" VPOS="535" WIDTH="79" HEIGHT="59" WC="0.6999">
+                            <Shape>
+                                <Polygon POINTS="549 541 553 594 628 583 625 535"/>
+                            </Shape>
+                            <Glyph ID="char_263" CONTENT="p" HPOS="549" VPOS="541" WIDTH="4" HEIGHT="53" GC="0.9516">
+                                <Shape>
+                                    <Polygon POINTS="549 541 553 594 553 594 549 541"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_264" CONTENT="r" HPOS="563" VPOS="540" WIDTH="4" HEIGHT="51" GC="0.3141">
+                                <Shape>
+                                    <Polygon POINTS="563 540 567 591 567 591 563 540"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_265" CONTENT="e" HPOS="582" VPOS="538" WIDTH="4" HEIGHT="49" GC="0.6772">
+                                <Shape>
+                                    <Polygon POINTS="582 538 586 587 586 587 582 538"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_266" CONTENT="l" HPOS="596" VPOS="537" WIDTH="4" HEIGHT="51" GC="0.922">
+                                <Shape>
+                                    <Polygon POINTS="596 537 600 588 600 588 596 537"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_267" CONTENT="e" HPOS="611" VPOS="536" WIDTH="4" HEIGHT="49" GC="0.5365">
+                                <Shape>
+                                    <Polygon POINTS="611 536 615 585 615 585 611 536"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_268" CONTENT="t" HPOS="625" VPOS="535" WIDTH="3" HEIGHT="48" GC="0.7981">
+                                <Shape>
+                                    <Polygon POINTS="625 535 628 583 628 583 625 535"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_b46ef71d-8308-4034-8dc4-814bc46312dd" HPOS="402" VPOS="572" WIDTH="219" HEIGHT="96" BASELINE="407 637 546 617 621 612" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="407 637 411 668 497 658 498 658 499 658 529 632 621 626 621 612 614 572 591 580 571 578 570 578 568 578 567 578 567 579 566 579 556 592 526 583 524 583 523 583 522 583 521 583 493 603 449 607 427 595 426 595 425 595 424 595 402 604 407 637"/>
+                        </Shape>
+                        <String ID="segment_78" CONTENT="Georg:" HPOS="408" VPOS="598" WIDTH="95" HEIGHT="69" WC="0.7266">
+                            <Shape>
+                                <Polygon POINTS="408 602 417 667 503 654 496 601"/>
+                            </Shape>
+                            <Glyph ID="char_269" CONTENT="G" HPOS="408" VPOS="602" WIDTH="9" HEIGHT="65" GC="0.9683">
+                                <Shape>
+                                    <Polygon POINTS="408 602 417 667 417 667 408 602"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_270" CONTENT="e" HPOS="433" VPOS="598" WIDTH="9" HEIGHT="66" GC="0.9169">
+                                <Shape>
+                                    <Polygon POINTS="433 598 442 664 442 664 433 598"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_271" CONTENT="o" HPOS="453" VPOS="607" WIDTH="8" HEIGHT="55" GC="0.5693">
+                                <Shape>
+                                    <Polygon POINTS="453 607 461 662 461 662 453 607"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_272" CONTENT="r" HPOS="465" VPOS="606" WIDTH="8" HEIGHT="55" GC="0.4846">
+                                <Shape>
+                                    <Polygon POINTS="465 606 473 661 473 661 465 606"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_273" CONTENT="g" HPOS="477" VPOS="604" WIDTH="8" HEIGHT="55" GC="0.6437">
+                                <Shape>
+                                    <Polygon POINTS="477 604 485 659 485 659 477 604"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_274" CONTENT=":" HPOS="496" VPOS="601" WIDTH="7" HEIGHT="53" GC="0.7765">
+                                <Shape>
+                                    <Polygon POINTS="496 601 503 654 503 654 496 601"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_79" HPOS="501"  VPOS="593" WIDTH="13"  HEIGHT="56"/>
+                        <String ID="segment_80" CONTENT="beljek" HPOS="519" VPOS="577" WIDTH="85" HEIGHT="58" WC="0.6632">
+                            <Shape>
+                                <Polygon POINTS="519 585 526 635 604 627 601 577"/>
+                            </Shape>
+                            <Glyph ID="char_276" CONTENT="b" HPOS="519" VPOS="585" WIDTH="7" HEIGHT="50" GC="0.336">
+                                <Shape>
+                                    <Polygon POINTS="519 585 526 635 526 635 519 585"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_277" CONTENT="e" HPOS="537" VPOS="586" WIDTH="7" HEIGHT="45" GC="0.9798">
+                                <Shape>
+                                    <Polygon POINTS="537 586 544 631 544 631 537 586"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_278" CONTENT="l" HPOS="559" VPOS="588" WIDTH="2" HEIGHT="42" GC="0.89">
+                                <Shape>
+                                    <Polygon POINTS="559 588 561 630 561 630 559 588"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_279" CONTENT="j" HPOS="570" VPOS="578" WIDTH="3" HEIGHT="51" GC="0.4728">
+                                <Shape>
+                                    <Polygon POINTS="570 578 573 629 573 629 570 578"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_280" CONTENT="e" HPOS="583" VPOS="579" WIDTH="3" HEIGHT="49" GC="0.5265">
+                                <Shape>
+                                    <Polygon POINTS="583 579 586 628 586 628 583 579"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_281" CONTENT="k" HPOS="601" VPOS="577" WIDTH="3" HEIGHT="50" GC="0.7743">
+                                <Shape>
+                                    <Polygon POINTS="601 577 604 627 604 627 601 577"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_661831e1-81bb-45d5-82cf-7b2859e0b2ac" HPOS="154" VPOS="670" WIDTH="326" HEIGHT="76" BASELINE="157 735 308 717 480 722" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="157 735 157 746 221 746 222 746 224 746 224 745 234 735 268 730 304 730 320 741 322 741 323 741 324 741 326 741 368 729 377 736 377 737 378 737 380 737 381 737 382 737 415 726 436 736 438 736 479 737 480 722 478 690 363 692 331 670 329 670 328 670 309 670 308 670 307 670 305 670 305 671 285 692 249 680 247 680 246 680 221 683 207 673 206 673 205 673 203 673 154 675 157 735"/>
+                        </Shape>
+                        <String ID="segment_81" CONTENT="Cheimenser" HPOS="157" VPOS="670" WIDTH="166" HEIGHT="76" WC="0.5921">
+                            <Shape>
+                                <Polygon POINTS="157 735 157 735 321 741 323 670"/>
+                            </Shape>
+                            <Glyph ID="char_282" CONTENT="C" HPOS="157" VPOS="735" WIDTH="0" HEIGHT="0" GC="0.4271">
+                                <Shape>
+                                    <Polygon POINTS="157 735 157 735 157 735 157 735"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_283" CONTENT="h" HPOS="164" VPOS="675" WIDTH="8" HEIGHT="71" GC="0.7553">
+                                <Shape>
+                                    <Polygon POINTS="164 675 172 746 172 746 164 675"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_284" CONTENT="e" HPOS="192" VPOS="673" WIDTH="9" HEIGHT="73" GC="0.7733">
+                                <Shape>
+                                    <Polygon POINTS="192 673 201 746 201 746 192 673"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_285" CONTENT="i" HPOS="213" VPOS="677" WIDTH="8" HEIGHT="69" GC="0.7591">
+                                <Shape>
+                                    <Polygon POINTS="213 677 221 746 221 746 213 677"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_286" CONTENT="m" HPOS="227" VPOS="682" WIDTH="7" HEIGHT="53" GC="0.6082">
+                                <Shape>
+                                    <Polygon POINTS="227 682 234 735 234 735 227 682"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_287" CONTENT="e" HPOS="263" VPOS="685" WIDTH="5" HEIGHT="45" GC="0.5672">
+                                <Shape>
+                                    <Polygon POINTS="263 685 268 730 268 730 263 685"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_288" CONTENT="n" HPOS="277" VPOS="689" WIDTH="5" HEIGHT="41" GC="0.3867">
+                                <Shape>
+                                    <Polygon POINTS="277 689 282 730 282 730 277 689"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_289" CONTENT="s" HPOS="297" VPOS="679" WIDTH="6" HEIGHT="51" GC="0.4116">
+                                <Shape>
+                                    <Polygon POINTS="297 679 303 730 303 730 297 679"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_290" CONTENT="e" HPOS="308" VPOS="670" WIDTH="2" HEIGHT="63" GC="0.6363">
+                                <Shape>
+                                    <Polygon POINTS="310 670 308 733 308 733 310 670"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_291" CONTENT="r" HPOS="321" VPOS="670" WIDTH="2" HEIGHT="71" GC="0.5963">
+                                <Shape>
+                                    <Polygon POINTS="323 670 321 741 321 741 323 670"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_54530879-5567-4b6f-8d23-46ba364b2915" HPOS="196" VPOS="769" WIDTH="119" HEIGHT="51" BASELINE="198 807 315 800" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="198 807 198 820 250 810 288 817 289 817 290 817 315 807 315 800 312 769 196 781 198 807"/>
+                        </Shape>
+                        <String ID="segment_82" CONTENT="ner" HPOS="212" VPOS="771" WIDTH="83" HEIGHT="46" WC="0.6402">
+                            <Shape>
+                                <Polygon POINTS="212 779 215 817 295 815 292 771"/>
+                            </Shape>
+                            <Glyph ID="char_292" CONTENT="n" HPOS="212" VPOS="779" WIDTH="3" HEIGHT="38" GC="0.4229">
+                                <Shape>
+                                    <Polygon POINTS="212 779 215 817 215 817 212 779"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_293" CONTENT="e" HPOS="272" VPOS="773" WIDTH="3" HEIGHT="42" GC="0.8936">
+                                <Shape>
+                                    <Polygon POINTS="272 773 275 815 275 815 272 773"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_294" CONTENT="r" HPOS="292" VPOS="771" WIDTH="3" HEIGHT="44" GC="0.6039">
+                                <Shape>
+                                    <Polygon POINTS="292 771 295 815 295 815 292 771"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_11e8c2b2-8b17-449e-834b-c5f907d1d1fa" HPOS="460" VPOS="737" WIDTH="78" HEIGHT="70" BASELINE="461 783 538 785" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="461 783 460 799 536 807 538 785 538 739 514 737 513 737 512 737 511 737 511 739 489 758 461 758 461 783"/>
+                        </Shape>
+                        <String CONTENT=""/>
+                    </TextLine>
+
+                    <TextLine ID="_ae9d2326-c65e-4f42-9235-6d0bba7cce61" HPOS="57" VPOS="817" WIDTH="618" HEIGHT="105" BASELINE="60 914 212 902 278 888 372 878 675 862" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="60 914 60 922 114 920 115 920 117 920 117 919 118 919 122 914 231 914 231 912 232 912 269 900 299 907 300 907 302 907 382 888 411 895 412 895 475 882 493 890 494 890 495 890 497 890 498 890 498 888 499 888 506 880 532 878 560 888 561 888 562 888 563 888 592 881 634 883 635 883 636 883 675 868 675 862 669 824 652 838 645 833 644 833 643 833 641 833 640 833 620 843 601 838 600 838 599 838 597 838 584 844 527 817 526 817 524 817 482 825 454 820 453 820 344 828 343 828 342 828 342 829 329 842 312 837 310 837 309 837 308 837 307 837 264 868 255 863 254 863 253 863 251 863 250 863 237 873 217 868 216 868 215 868 213 868 212 868 202 877 57 886 60 914"/>
+                        </Shape>
+                        <String ID="segment_83" CONTENT="huio" HPOS="76" VPOS="880" WIDTH="74" HEIGHT="41" WC="0.5559">
+                            <Shape>
+                                <Polygon POINTS="76 885 79 921 150 914 148 880"/>
+                            </Shape>
+                            <Glyph ID="char_295" CONTENT="h" HPOS="76" VPOS="885" WIDTH="3" HEIGHT="36" GC="0.6386">
+                                <Shape>
+                                    <Polygon POINTS="76 885 79 921 79 921 76 885"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_296" CONTENT="u" HPOS="106" VPOS="883" WIDTH="9" HEIGHT="37" GC="0.727">
+                                <Shape>
+                                    <Polygon POINTS="106 883 109 920 115 920 112 883"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_297" CONTENT="i" HPOS="130" VPOS="881" WIDTH="2" HEIGHT="33" GC="0.5101">
+                                <Shape>
+                                    <Polygon POINTS="130 881 132 914 132 914 130 881"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_298" CONTENT="o" HPOS="148" VPOS="880" WIDTH="2" HEIGHT="34" GC="0.3479">
+                                <Shape>
+                                    <Polygon POINTS="148 880 150 914 150 914 148 880"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_84" HPOS="172"  VPOS="879" WIDTH="8"  HEIGHT="35"/>
+                        <String ID="segment_85" CONTENT="concuncti" HPOS="196" VPOS="828" WIDTH="157" HEIGHT="86" WC="0.945">
+                            <Shape>
+                                <Polygon POINTS="196 877 198 914 353 895 346 828"/>
+                            </Shape>
+                            <Glyph ID="char_300" CONTENT="c" HPOS="196" VPOS="877" WIDTH="2" HEIGHT="37" GC="0.9924">
+                                <Shape>
+                                    <Polygon POINTS="196 877 198 914 198 914 196 877"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_301" CONTENT="o" HPOS="209" VPOS="871" WIDTH="9" HEIGHT="43" GC="0.9977">
+                                <Shape>
+                                    <Polygon POINTS="209 871 218 914 218 914 209 871"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_302" CONTENT="n" HPOS="227" VPOS="871" WIDTH="9" HEIGHT="40" GC="0.9935">
+                                <Shape>
+                                    <Polygon POINTS="227 871 236 911 236 911 227 871"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_303" CONTENT="c" HPOS="250" VPOS="863" WIDTH="9" HEIGHT="40" GC="0.6426">
+                                <Shape>
+                                    <Polygon POINTS="250 863 259 903 259 903 250 863"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_304" CONTENT="u" HPOS="269" VPOS="864" WIDTH="8" HEIGHT="38" GC="0.9796">
+                                <Shape>
+                                    <Polygon POINTS="269 864 277 902 277 902 269 864"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_305" CONTENT="n" HPOS="299" VPOS="843" WIDTH="7" HEIGHT="63" GC="0.9937">
+                                <Shape>
+                                    <Polygon POINTS="299 843 306 906 306 906 299 843"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_306" CONTENT="c" HPOS="323" VPOS="840" WIDTH="7" HEIGHT="60" GC="0.9512">
+                                <Shape>
+                                    <Polygon POINTS="323 840 330 900 330 900 323 840"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_307" CONTENT="t" HPOS="340" VPOS="831" WIDTH="7" HEIGHT="65" GC="0.9974">
+                                <Shape>
+                                    <Polygon POINTS="340 831 347 896 347 896 340 831"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_308" CONTENT="i" HPOS="346" VPOS="828" WIDTH="7" HEIGHT="67" GC="0.9573">
+                                <Shape>
+                                    <Polygon POINTS="346 828 353 895 353 895 346 828"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_86" HPOS="365"  VPOS="826" WIDTH="7"  HEIGHT="64"/>
+                        <String ID="segment_87" CONTENT="sunt" HPOS="380" VPOS="821" WIDTH="57" HEIGHT="72" WC="0.8124">
+                            <Shape>
+                                <Polygon POINTS="380 825 383 888 437 890 434 821"/>
+                            </Shape>
+                            <Glyph ID="char_310" CONTENT="s" HPOS="380" VPOS="825" WIDTH="3" HEIGHT="63" GC="0.8939">
+                                <Shape>
+                                    <Polygon POINTS="380 825 383 888 383 888 380 825"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_311" CONTENT="u" HPOS="392" VPOS="824" WIDTH="3" HEIGHT="67" GC="0.8876">
+                                <Shape>
+                                    <Polygon POINTS="392 824 395 891 395 891 392 824"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_312" CONTENT="n" HPOS="416" VPOS="823" WIDTH="3" HEIGHT="70" GC="0.5273">
+                                <Shape>
+                                    <Polygon POINTS="416 823 419 893 419 893 416 823"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_313" CONTENT="t" HPOS="434" VPOS="821" WIDTH="3" HEIGHT="69" GC="0.9408">
+                                <Shape>
+                                    <Polygon POINTS="434 821 437 890 437 890 434 821"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_88" HPOS="458"  VPOS="821" WIDTH="9"  HEIGHT="64"/>
+                        <String ID="segment_89" CONTENT="Jacharias" HPOS="482" VPOS="818" WIDTH="165" HEIGHT="69" WC="0.7807">
+                            <Shape>
+                                <Polygon POINTS="482 825 485 887 647 879 645 833"/>
+                            </Shape>
+                            <Glyph ID="char_315" CONTENT="J" HPOS="482" VPOS="825" WIDTH="3" HEIGHT="62" GC="0.2534">
+                                <Shape>
+                                    <Polygon POINTS="482 825 485 887 485 887 482 825"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_316" CONTENT="a" HPOS="500" VPOS="822" WIDTH="3" HEIGHT="61" GC="0.9218">
+                                <Shape>
+                                    <Polygon POINTS="500 822 503 883 503 883 500 822"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_317" CONTENT="c" HPOS="530" VPOS="818" WIDTH="3" HEIGHT="60" GC="0.9652">
+                                <Shape>
+                                    <Polygon POINTS="530 818 533 878 533 878 530 818"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_318" CONTENT="h" HPOS="548" VPOS="827" WIDTH="3" HEIGHT="58" GC="0.8326">
+                                <Shape>
+                                    <Polygon POINTS="548 827 551 885 551 885 548 827"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_319" CONTENT="a" HPOS="573" VPOS="839" WIDTH="2" HEIGHT="46" GC="0.9024">
+                                <Shape>
+                                    <Polygon POINTS="573 839 575 885 575 885 573 839"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_320" CONTENT="r" HPOS="603" VPOS="838" WIDTH="2" HEIGHT="44" GC="0.5264">
+                                <Shape>
+                                    <Polygon POINTS="603 838 605 882 605 882 603 838"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_321" CONTENT="i" HPOS="615" VPOS="842" WIDTH="2" HEIGHT="40" GC="0.7901">
+                                <Shape>
+                                    <Polygon POINTS="615 842 617 882 617 882 615 842"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_322" CONTENT="a" HPOS="627" VPOS="840" WIDTH="2" HEIGHT="43" GC="0.8691">
+                                <Shape>
+                                    <Polygon POINTS="627 840 629 883 629 883 627 840"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_323" CONTENT="s" HPOS="645" VPOS="833" WIDTH="2" HEIGHT="46" GC="0.9656">
+                                <Shape>
+                                    <Polygon POINTS="645 833 647 879 647 879 645 833"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_d81cb662-1637-4cf3-8c46-4f624598ffa1" HPOS="86" VPOS="905" WIDTH="425" HEIGHT="89" BASELINE="89 971 236 966 320 952 511 941" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="89 971 90 994 151 984 186 989 187 989 265 984 266 984 268 984 268 983 275 976 302 980 303 980 304 980 305 980 322 965 342 975 343 975 344 975 346 975 347 975 373 958 511 950 511 941 508 908 494 905 493 905 492 905 490 905 489 905 461 925 415 910 414 910 412 910 307 916 305 916 268 935 258 929 256 929 255 929 254 929 253 929 251 929 251 930 241 939 201 932 200 932 198 932 166 944 144 939 143 939 142 939 86 949 89 971"/>
+                        </Shape>
+                        <String ID="segment_90" CONTENT="chuester" HPOS="118" VPOS="932" WIDTH="139" HEIGHT="57" WC="0.7957">
+                            <Shape>
+                                <Polygon POINTS="118 943 120 989 257 984 249 932"/>
+                            </Shape>
+                            <Glyph ID="char_324" CONTENT="c" HPOS="118" VPOS="943" WIDTH="2" HEIGHT="46" GC="0.483">
+                                <Shape>
+                                    <Polygon POINTS="118 943 120 989 120 989 118 943"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_325" CONTENT="h" HPOS="133" VPOS="941" WIDTH="2" HEIGHT="46" GC="0.7914">
+                                <Shape>
+                                    <Polygon POINTS="133 941 135 987 135 987 133 941"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_326" CONTENT="u" HPOS="163" VPOS="943" WIDTH="2" HEIGHT="43" GC="0.9537">
+                                <Shape>
+                                    <Polygon POINTS="163 943 165 986 165 986 163 943"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_327" CONTENT="e" HPOS="193" VPOS="934" WIDTH="2" HEIGHT="55" GC="0.9524">
+                                <Shape>
+                                    <Polygon POINTS="193 934 195 989 195 989 193 934"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_328" CONTENT="s" HPOS="208" VPOS="933" WIDTH="2" HEIGHT="55" GC="0.9021">
+                                <Shape>
+                                    <Polygon POINTS="208 933 210 988 210 988 208 933"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_329" CONTENT="t" HPOS="223" VPOS="936" WIDTH="2" HEIGHT="51" GC="0.5423">
+                                <Shape>
+                                    <Polygon POINTS="223 936 225 987 225 987 223 936"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_330" CONTENT="e" HPOS="233" VPOS="938" WIDTH="2" HEIGHT="48" GC="0.9642">
+                                <Shape>
+                                    <Polygon POINTS="233 938 235 986 235 986 233 938"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_331" CONTENT="r" HPOS="249" VPOS="932" WIDTH="8" HEIGHT="52" GC="0.7769">
+                                <Shape>
+                                    <Polygon POINTS="249 932 257 984 257 984 249 932"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_91" HPOS="269"  VPOS="932" WIDTH="12"  HEIGHT="45"/>
+                        <String ID="segment_92" CONTENT="de" HPOS="293" VPOS="915" WIDTH="31" HEIGHT="65" WC="0.992">
+                            <Shape>
+                                <Polygon POINTS="293 922 302 980 324 966 321 915"/>
+                            </Shape>
+                            <Glyph ID="char_333" CONTENT="d" HPOS="293" VPOS="922" WIDTH="9" HEIGHT="58" GC="0.9895">
+                                <Shape>
+                                    <Polygon POINTS="293 922 302 980 302 980 293 922"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_334" CONTENT="e" HPOS="321" VPOS="915" WIDTH="3" HEIGHT="51" GC="0.9946">
+                                <Shape>
+                                    <Polygon POINTS="321 915 324 966 324 966 321 915"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_93" HPOS="341"  VPOS="914" WIDTH="8"  HEIGHT="61"/>
+                        <String ID="segment_94" CONTENT="Murdin" HPOS="361" VPOS="908" WIDTH="127" HEIGHT="56" WC="0.7126">
+                            <Shape>
+                                <Polygon POINTS="361 913 364 964 488 951 485 908"/>
+                            </Shape>
+                            <Glyph ID="char_336" CONTENT="M" HPOS="361" VPOS="913" WIDTH="3" HEIGHT="51" GC="0.9918">
+                                <Shape>
+                                    <Polygon POINTS="361 913 364 964 364 964 361 913"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_337" CONTENT="u" HPOS="406" VPOS="910" WIDTH="2" HEIGHT="46" GC="0.7538">
+                                <Shape>
+                                    <Polygon POINTS="406 910 408 956 408 956 406 910"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_338" CONTENT="r" HPOS="426" VPOS="913" WIDTH="2" HEIGHT="42" GC="0.6049">
+                                <Shape>
+                                    <Polygon POINTS="426 913 428 955 428 955 426 913"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_339" CONTENT="d" HPOS="441" VPOS="918" WIDTH="2" HEIGHT="36" GC="0.3831">
+                                <Shape>
+                                    <Polygon POINTS="441 918 443 954 443 954 441 918"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_340" CONTENT="i" HPOS="466" VPOS="921" WIDTH="2" HEIGHT="31" GC="0.8066">
+                                <Shape>
+                                    <Polygon POINTS="466 921 468 952 468 952 466 921"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_341" CONTENT="n" HPOS="485" VPOS="908" WIDTH="3" HEIGHT="43" GC="0.7355">
+                                <Shape>
+                                    <Polygon POINTS="485 908 488 951 488 951 485 908"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_3b665da3-e4f5-481a-a74f-e3951f0dc7b2" HPOS="83" VPOS="979" WIDTH="97" HEIGHT="77" BASELINE="88 1040 180 1033" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="88 1040 88 1056 144 1056 144 1054 146 1054 180 1042 180 1033 173 979 83 991 88 1040"/>
+                        </Shape>
+                        <String ID="segment_95" CONTENT="sula" HPOS="88" VPOS="984" WIDTH="52" HEIGHT="72" WC="0.6785">
+                            <Shape>
+                                <Polygon POINTS="88 1040 88 1040 140 1056 135 984"/>
+                            </Shape>
+                            <Glyph ID="char_342" CONTENT="s" HPOS="88" VPOS="1040" WIDTH="0" HEIGHT="0" GC="0.3325">
+                                <Shape>
+                                    <Polygon POINTS="88 1040 88 1040 88 1040 88 1040"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_343" CONTENT="u" HPOS="91" VPOS="990" WIDTH="5" HEIGHT="66" GC="0.5064">
+                                <Shape>
+                                    <Polygon POINTS="91 990 96 1056 96 1056 91 990"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_344" CONTENT="l" HPOS="116" VPOS="987" WIDTH="5" HEIGHT="69" GC="0.9426">
+                                <Shape>
+                                    <Polygon POINTS="116 987 121 1056 121 1056 116 987"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_345" CONTENT="a" HPOS="135" VPOS="984" WIDTH="5" HEIGHT="72" GC="0.9326">
+                                <Shape>
+                                    <Polygon POINTS="135 984 140 1056 140 1056 135 984"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_2abf65b6-d996-499e-a254-2ae3904e304e" HPOS="188" VPOS="993" WIDTH="117" HEIGHT="69" BASELINE="192 1030 304 1018" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="192 1030 195 1062 227 1059 229 1059 230 1059 230 1058 231 1058 245 1042 271 1033 305 1033 304 1018 300 993 188 1004 192 1030"/>
+                        </Shape>
+                        <String ID="segment_96" CONTENT="pan" HPOS="205" VPOS="996" WIDTH="67" HEIGHT="64" WC="0.793">
+                            <Shape>
+                                <Polygon POINTS="205 1002 211 1060 272 1033 268 996"/>
+                            </Shape>
+                            <Glyph ID="char_346" CONTENT="p" HPOS="205" VPOS="1002" WIDTH="6" HEIGHT="58" GC="0.833">
+                                <Shape>
+                                    <Polygon POINTS="205 1002 211 1060 211 1060 205 1002"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_347" CONTENT="a" HPOS="242" VPOS="999" WIDTH="5" HEIGHT="42" GC="0.9102">
+                                <Shape>
+                                    <Polygon POINTS="242 999 247 1041 247 1041 242 999"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_348" CONTENT="n" HPOS="268" VPOS="996" WIDTH="4" HEIGHT="37" GC="0.6359">
+                                <Shape>
+                                    <Polygon POINTS="268 996 272 1033 272 1033 268 996"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_cd0a2e46-c0b5-4eea-a2fd-650ea3004019" HPOS="372" VPOS="966" WIDTH="146" HEIGHT="58" BASELINE="376 1008 518 996" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="376 1008 376 1019 402 1024 404 1024 405 1024 406 1024 406 1023 407 1023 411 1018 454 1020 455 1020 518 1009 518 996 513 966 421 984 392 969 391 969 390 969 372 970 376 1008"/>
+                        </Shape>
+                        <String ID="segment_97" CONTENT="dlens" HPOS="383" VPOS="969" WIDTH="76" HEIGHT="54" WC="0.6145">
+                            <Shape>
+                                <Polygon POINTS="383 969 387 1021 459 1019 456 977"/>
+                            </Shape>
+                            <Glyph ID="char_349" CONTENT="d" HPOS="383" VPOS="969" WIDTH="4" HEIGHT="52" GC="0.8788">
+                                <Shape>
+                                    <Polygon POINTS="383 969 387 1021 387 1021 383 969"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_350" CONTENT="l" HPOS="402" VPOS="974" WIDTH="4" HEIGHT="49" GC="0.5598">
+                                <Shape>
+                                    <Polygon POINTS="402 974 406 1023 406 1023 402 974"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_351" CONTENT="e" HPOS="422" VPOS="984" WIDTH="3" HEIGHT="35" GC="0.7302">
+                                <Shape>
+                                    <Polygon POINTS="422 984 425 1019 425 1019 422 984"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_352" CONTENT="n" HPOS="437" VPOS="981" WIDTH="3" HEIGHT="38" GC="0.5557">
+                                <Shape>
+                                    <Polygon POINTS="437 981 440 1019 440 1019 437 981"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_353" CONTENT="s" HPOS="456" VPOS="977" WIDTH="3" HEIGHT="42" GC="0.348">
+                                <Shape>
+                                    <Polygon POINTS="456 977 459 1019 459 1019 456 977"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_98" HPOS="475"  VPOS="973" WIDTH="4"  HEIGHT="43"/>
+                        <String ID="segment_99" CONTENT="de" HPOS="484" VPOS="968" WIDTH="23" HEIGHT="46" WC="0.7863">
+                            <Shape>
+                                <Polygon POINTS="484 972 488 1014 507 1011 503 968"/>
+                            </Shape>
+                            <Glyph ID="char_355" CONTENT="d" HPOS="484" VPOS="972" WIDTH="4" HEIGHT="42" GC="0.7014">
+                                <Shape>
+                                    <Polygon POINTS="484 972 488 1014 488 1014 484 972"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_356" CONTENT="e" HPOS="503" VPOS="968" WIDTH="4" HEIGHT="43" GC="0.8712">
+                                <Shape>
+                                    <Polygon POINTS="503 968 507 1011 507 1011 503 968"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_b2bf1672-15c5-44a8-8b26-9a65187512c9" HPOS="631" VPOS="873" WIDTH="13" HEIGHT="73" BASELINE="631 922 644 922" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="631 922 631 946 644 945 644 922 643 873 631 873 631 922"/>
+                        </Shape>
+                        <String CONTENT=""/>
+                    </TextLine>
+
+                    <TextLine ID="_a35559f9-e72a-4ee3-a111-16fa3d632519" HPOS="533" VPOS="946" WIDTH="131" HEIGHT="71" BASELINE="536 994 664 988" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="536 994 536 1009 565 1017 566 1017 567 1017 613 1005 664 1012 664 988 659 946 636 947 635 947 634 947 606 964 585 958 584 958 582 958 581 958 555 966 533 964 536 994"/>
+                        </Shape>
+                        <String ID="segment_100" CONTENT="pud" HPOS="552" VPOS="960" WIDTH="53" HEIGHT="54" WC="0.3392">
+                            <Shape>
+                                <Polygon POINTS="552 966 554 1014 605 1007 603 963"/>
+                            </Shape>
+                            <Glyph ID="char_357" CONTENT="p" HPOS="552" VPOS="966" WIDTH="2" HEIGHT="48" GC="0.2079">
+                                <Shape>
+                                    <Polygon POINTS="552 966 554 1014 554 1014 552 966"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_358" CONTENT="u" HPOS="574" VPOS="960" WIDTH="3" HEIGHT="54" GC="0.3766">
+                                <Shape>
+                                    <Polygon POINTS="574 960 577 1014 577 1014 574 960"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_359" CONTENT="d" HPOS="603" VPOS="963" WIDTH="2" HEIGHT="44" GC="0.4332">
+                                <Shape>
+                                    <Polygon POINTS="603 963 605 1007 605 1007 603 963"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_a419d69c-13e4-48bd-b151-977c1ae9f32a" HPOS="98" VPOS="999" WIDTH="599" HEIGHT="122" BASELINE="101 1100 368 1066 697 1049" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="101 1100 103 1121 153 1116 154 1116 183 1102 198 1112 200 1112 201 1112 202 1112 203 1112 205 1112 213 1106 251 1110 253 1110 254 1110 255 1110 284 1088 305 1087 372 1092 373 1092 375 1092 376 1092 376 1091 386 1079 433 1077 472 1091 473 1091 474 1091 475 1091 477 1091 485 1083 498 1090 499 1090 501 1090 502 1090 503 1090 503 1088 509 1082 522 1088 523 1088 524 1088 585 1083 586 1083 587 1083 621 1062 673 1069 674 1069 675 1069 677 1069 697 1054 697 1049 692 999 670 1000 669 1000 668 1000 631 1025 555 1030 519 1014 518 1014 494 1014 493 1014 449 1018 448 1018 446 1018 446 1019 425 1037 395 1030 394 1030 392 1030 391 1030 391 1032 381 1040 357 1038 356 1038 354 1038 353 1038 353 1039 352 1039 347 1047 308 1029 307 1029 305 1029 244 1034 242 1034 241 1034 210 1059 98 1059 101 1100"/>
+                        </Shape>
+                        <String ID="segment_101" CONTENT="tetten" HPOS="103" VPOS="1059" WIDTH="74" HEIGHT="61" WC="0.8623">
+                            <Shape>
+                                <Polygon POINTS="103 1059 111 1120 177 1105 171 1059"/>
+                            </Shape>
+                            <Glyph ID="char_360" CONTENT="t" HPOS="103" VPOS="1059" WIDTH="8" HEIGHT="61" GC="0.796">
+                                <Shape>
+                                    <Polygon POINTS="103 1059 111 1120 111 1120 103 1059"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_361" CONTENT="e" HPOS="116" VPOS="1059" WIDTH="8" HEIGHT="60" GC="0.8059">
+                                <Shape>
+                                    <Polygon POINTS="116 1059 124 1119 124 1119 116 1059"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_362" CONTENT="t" HPOS="130" VPOS="1059" WIDTH="8" HEIGHT="59" GC="0.9554">
+                                <Shape>
+                                    <Polygon POINTS="130 1059 138 1118 138 1118 130 1059"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_363" CONTENT="t" HPOS="144" VPOS="1059" WIDTH="7" HEIGHT="57" GC="0.9573">
+                                <Shape>
+                                    <Polygon POINTS="144 1059 151 1116 151 1116 144 1059"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_364" CONTENT="e" HPOS="157" VPOS="1059" WIDTH="7" HEIGHT="52" GC="0.9322">
+                                <Shape>
+                                    <Polygon POINTS="157 1059 164 1111 164 1111 157 1059"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_365" CONTENT="n" HPOS="171" VPOS="1059" WIDTH="6" HEIGHT="46" GC="0.7267">
+                                <Shape>
+                                    <Polygon POINTS="171 1059 177 1105 177 1105 171 1059"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_102" HPOS="192"  VPOS="1059" WIDTH="13"  HEIGHT="53"/>
+                        <String ID="segment_103" CONTENT="filia," HPOS="212" VPOS="1030" WIDTH="93" HEIGHT="80" WC="0.8299">
+                            <Shape>
+                                <Polygon POINTS="212 1057 219 1107 305 1087 298 1030"/>
+                            </Shape>
+                            <Glyph ID="char_367" CONTENT="f" HPOS="212" VPOS="1057" WIDTH="7" HEIGHT="50" GC="0.9913">
+                                <Shape>
+                                    <Polygon POINTS="212 1057 219 1107 219 1107 212 1057"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_368" CONTENT="i" HPOS="231" VPOS="1042" WIDTH="8" HEIGHT="67" GC="0.9903">
+                                <Shape>
+                                    <Polygon POINTS="231 1042 239 1109 239 1109 231 1042"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_369" CONTENT="l" HPOS="244" VPOS="1034" WIDTH="9" HEIGHT="76" GC="0.9465">
+                                <Shape>
+                                    <Polygon POINTS="244 1034 253 1110 253 1110 244 1034"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_370" CONTENT="i" HPOS="257" VPOS="1033" WIDTH="9" HEIGHT="69" GC="0.715">
+                                <Shape>
+                                    <Polygon POINTS="257 1033 266 1102 266 1102 257 1033"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_371" CONTENT="a" HPOS="271" VPOS="1032" WIDTH="7" HEIGHT="60" GC="0.653">
+                                <Shape>
+                                    <Polygon POINTS="271 1032 278 1092 278 1092 271 1032"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_372" CONTENT="," HPOS="298" VPOS="1030" WIDTH="7" HEIGHT="57" GC="0.6831">
+                                <Shape>
+                                    <Polygon POINTS="298 1030 305 1087 305 1087 298 1030"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_104" HPOS="305"  VPOS="1029" WIDTH="14"  HEIGHT="59"/>
+                        <String ID="segment_105" CONTENT="teste" HPOS="326" VPOS="1033" WIDTH="67" HEIGHT="58" WC="0.8133">
+                            <Shape>
+                                <Polygon POINTS="326 1037 332 1089 393 1079 390 1033"/>
+                            </Shape>
+                            <Glyph ID="char_374" CONTENT="t" HPOS="326" VPOS="1037" WIDTH="6" HEIGHT="52" GC="0.9472">
+                                <Shape>
+                                    <Polygon POINTS="326 1037 332 1089 332 1089 326 1037"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_375" CONTENT="e" HPOS="341" VPOS="1044" WIDTH="6" HEIGHT="46" GC="0.8677">
+                                <Shape>
+                                    <Polygon POINTS="341 1044 347 1090 347 1090 341 1044"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_376" CONTENT="s" HPOS="354" VPOS="1038" WIDTH="7" HEIGHT="53" GC="0.7891">
+                                <Shape>
+                                    <Polygon POINTS="354 1038 361 1091 361 1091 354 1038"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_377" CONTENT="t" HPOS="376" VPOS="1040" WIDTH="3" HEIGHT="47" GC="0.5172">
+                                <Shape>
+                                    <Polygon POINTS="376 1040 379 1087 379 1087 376 1040"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_378" CONTENT="e" HPOS="390" VPOS="1033" WIDTH="3" HEIGHT="46" GC="0.9451">
+                                <Shape>
+                                    <Polygon POINTS="390 1033 393 1079 393 1079 390 1033"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_106" HPOS="417"  VPOS="1035" WIDTH="10"  HEIGHT="43"/>
+                        <String ID="segment_107" CONTENT="sunt" HPOS="437" VPOS="1014" WIDTH="65" HEIGHT="77" WC="0.922">
+                            <Shape>
+                                <Polygon POINTS="437 1027 440 1079 502 1090 498 1014"/>
+                            </Shape>
+                            <Glyph ID="char_380" CONTENT="s" HPOS="437" VPOS="1027" WIDTH="3" HEIGHT="52" GC="0.9518">
+                                <Shape>
+                                    <Polygon POINTS="437 1027 440 1079 440 1079 437 1027"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_381" CONTENT="u" HPOS="450" VPOS="1018" WIDTH="4" HEIGHT="67" GC="0.8087">
+                                <Shape>
+                                    <Polygon POINTS="450 1018 454 1085 454 1085 450 1018"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_382" CONTENT="n" HPOS="470" VPOS="1016" WIDTH="4" HEIGHT="75" GC="0.9696">
+                                <Shape>
+                                    <Polygon POINTS="470 1016 474 1091 474 1091 470 1016"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_383" CONTENT="t" HPOS="498" VPOS="1014" WIDTH="4" HEIGHT="76" GC="0.9578">
+                                <Shape>
+                                    <Polygon POINTS="498 1014 502 1090 502 1090 498 1014"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_108" HPOS="518"  VPOS="1014" WIDTH="11"  HEIGHT="74"/>
+                        <String ID="segment_109" CONTENT="Lrecore" HPOS="539" VPOS="1005" WIDTH="125" HEIGHT="82" WC="0.6419">
+                            <Shape>
+                                <Polygon POINTS="539 1023 542 1087 664 1068 661 1005"/>
+                            </Shape>
+                            <Glyph ID="char_385" CONTENT="L" HPOS="539" VPOS="1023" WIDTH="3" HEIGHT="64" GC="0.6887">
+                                <Shape>
+                                    <Polygon POINTS="539 1023 542 1087 542 1087 539 1023"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_386" CONTENT="r" HPOS="560" VPOS="1030" WIDTH="3" HEIGHT="55" GC="0.4171">
+                                <Shape>
+                                    <Polygon POINTS="560 1030 563 1085 563 1085 560 1030"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_387" CONTENT="e" HPOS="587" VPOS="1028" WIDTH="3" HEIGHT="53" GC="0.9656">
+                                <Shape>
+                                    <Polygon POINTS="587 1028 590 1081 590 1081 587 1028"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_388" CONTENT="c" HPOS="608" VPOS="1027" WIDTH="2" HEIGHT="42" GC="0.749">
+                                <Shape>
+                                    <Polygon POINTS="608 1027 610 1069 610 1069 608 1027"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_389" CONTENT="o" HPOS="621" VPOS="1026" WIDTH="2" HEIGHT="36" GC="0.4156">
+                                <Shape>
+                                    <Polygon POINTS="621 1026 623 1062 623 1062 621 1026"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_390" CONTENT="r" HPOS="642" VPOS="1018" WIDTH="2" HEIGHT="47" GC="0.6986">
+                                <Shape>
+                                    <Polygon POINTS="642 1018 644 1065 644 1065 642 1018"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_391" CONTENT="e" HPOS="661" VPOS="1005" WIDTH="3" HEIGHT="63" GC="0.559">
+                                <Shape>
+                                    <Polygon POINTS="661 1005 664 1068 664 1068 661 1005"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+
+                    <TextLine ID="_26030090-9590-4d63-9a67-0d5a2978adb6" HPOS="62" VPOS="1078" WIDTH="606" HEIGHT="105" BASELINE="66 1161 241 1155 386 1127 668 1110" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="66 1161 66 1175 128 1183 129 1183 313 1169 314 1169 332 1160 353 1164 354 1164 356 1164 399 1141 412 1146 414 1146 415 1146 465 1136 485 1145 487 1145 488 1145 489 1145 490 1145 490 1144 501 1132 605 1125 636 1137 638 1137 639 1137 640 1137 668 1121 668 1110 664 1083 529 1084 528 1084 527 1084 518 1092 493 1078 492 1078 490 1078 450 1082 449 1082 448 1082 424 1102 391 1103 366 1092 365 1092 329 1091 328 1091 327 1091 299 1106 259 1098 258 1098 193 1102 192 1102 191 1102 182 1110 154 1105 153 1105 152 1105 151 1105 151 1106 140 1116 62 1127 66 1161"/>
+                        </Shape>
+                        <String ID="segment_110" CONTENT="schuester" HPOS="79" VPOS="1099" WIDTH="175" HEIGHT="84" WC="0.8323">
+                            <Shape>
+                                <Polygon POINTS="79 1125 81 1177 254 1174 239 1099"/>
+                            </Shape>
+                            <Glyph ID="char_392" CONTENT="s" HPOS="79" VPOS="1125" WIDTH="2" HEIGHT="52" GC="0.3637">
+                                <Shape>
+                                    <Polygon POINTS="79 1125 81 1177 81 1177 79 1125"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_393" CONTENT="c" HPOS="107" VPOS="1121" WIDTH="2" HEIGHT="60" GC="0.5874">
+                                <Shape>
+                                    <Polygon POINTS="107 1121 109 1181 109 1181 107 1121"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_394" CONTENT="h" HPOS="129" VPOS="1118" WIDTH="2" HEIGHT="65" GC="0.9115">
+                                <Shape>
+                                    <Polygon POINTS="129 1118 131 1183 131 1183 129 1118"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_395" CONTENT="u" HPOS="149" VPOS="1108" WIDTH="3" HEIGHT="73" GC="0.7428">
+                                <Shape>
+                                    <Polygon POINTS="149 1108 152 1181 152 1181 149 1108"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_396" CONTENT="e" HPOS="184" VPOS="1108" WIDTH="3" HEIGHT="71" GC="0.9911">
+                                <Shape>
+                                    <Polygon POINTS="184 1108 187 1179 187 1179 184 1108"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_397" CONTENT="s" HPOS="199" VPOS="1102" WIDTH="3" HEIGHT="75" GC="0.9443">
+                                <Shape>
+                                    <Polygon POINTS="199 1102 202 1177 202 1177 199 1102"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_398" CONTENT="t" HPOS="213" VPOS="1101" WIDTH="3" HEIGHT="75" GC="0.9882">
+                                <Shape>
+                                    <Polygon POINTS="213 1101 216 1176 216 1176 213 1101"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_399" CONTENT="e" HPOS="234" VPOS="1099" WIDTH="3" HEIGHT="76" GC="0.9872">
+                                <Shape>
+                                    <Polygon POINTS="234 1099 237 1175 237 1175 234 1099"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_400" CONTENT="r" HPOS="239" VPOS="1099" WIDTH="15" HEIGHT="75" GC="0.9743">
+                                <Shape>
+                                    <Polygon POINTS="239 1099 254 1174 254 1174 239 1099"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_111" HPOS="261"  VPOS="1098" WIDTH="21"  HEIGHT="74"/>
+                        <String ID="segment_112" CONTENT="et" HPOS="284" VPOS="1103" WIDTH="34" HEIGHT="67" WC="0.9822">
+                            <Shape>
+                                <Polygon POINTS="284 1103 297 1170 318 1167 305 1103"/>
+                            </Shape>
+                            <Glyph ID="char_402" CONTENT="e" HPOS="284" VPOS="1103" WIDTH="13" HEIGHT="67" GC="0.99">
+                                <Shape>
+                                    <Polygon POINTS="284 1103 297 1170 297 1170 284 1103"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_403" CONTENT="t" HPOS="305" VPOS="1103" WIDTH="13" HEIGHT="64" GC="0.9743">
+                                <Shape>
+                                    <Polygon POINTS="305 1103 318 1167 318 1167 305 1103"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_113" HPOS="325"  VPOS="1092" WIDTH="13"  HEIGHT="69"/>
+                        <String ID="segment_114" CONTENT="pelchior" HPOS="346" VPOS="1078" WIDTH="150" HEIGHT="84" WC="0.7649">
+                            <Shape>
+                                <Polygon POINTS="346 1091 359 1162 496 1137 492 1078"/>
+                            </Shape>
+                            <Glyph ID="char_405" CONTENT="p" HPOS="346" VPOS="1091" WIDTH="13" HEIGHT="71" GC="0.3812">
+                                <Shape>
+                                    <Polygon POINTS="346 1091 359 1162 359 1162 346 1091"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_406" CONTENT="e" HPOS="395" VPOS="1103" WIDTH="2" HEIGHT="39" GC="0.7564">
+                                <Shape>
+                                    <Polygon POINTS="395 1103 397 1142 397 1142 395 1103"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_407" CONTENT="l" HPOS="409" VPOS="1102" WIDTH="2" HEIGHT="44" GC="0.9425">
+                                <Shape>
+                                    <Polygon POINTS="409 1102 411 1146 411 1146 409 1102"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_408" CONTENT="c" HPOS="430" VPOS="1097" WIDTH="2" HEIGHT="46" GC="0.8393">
+                                <Shape>
+                                    <Polygon POINTS="430 1097 432 1143 432 1143 430 1097"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_409" CONTENT="h" HPOS="436" VPOS="1092" WIDTH="3" HEIGHT="49" GC="0.6612">
+                                <Shape>
+                                    <Polygon POINTS="436 1092 439 1141 439 1141 436 1092"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_410" CONTENT="i" HPOS="450" VPOS="1081" WIDTH="11" HEIGHT="57" GC="0.7722">
+                                <Shape>
+                                    <Polygon POINTS="450 1082 453 1138 461 1137 458 1081"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_411" CONTENT="o" HPOS="472" VPOS="1080" WIDTH="3" HEIGHT="61" GC="0.8821">
+                                <Shape>
+                                    <Polygon POINTS="472 1080 475 1141 475 1141 472 1080"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_412" CONTENT="r" HPOS="492" VPOS="1078" WIDTH="4" HEIGHT="59" GC="0.8843">
+                                <Shape>
+                                    <Polygon POINTS="492 1078 496 1137 496 1137 492 1078"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                        <SP ID="segment_115" HPOS="521"  VPOS="1089" WIDTH="3"  HEIGHT="41"/>
+                        <String ID="segment_116" CONTENT="pistor" HPOS="543" VPOS="1083" WIDTH="95" HEIGHT="54" WC="0.8574">
+                            <Shape>
+                                <Polygon POINTS="543 1084 546 1129 638 1137 635 1083"/>
+                            </Shape>
+                            <Glyph ID="char_414" CONTENT="p" HPOS="543" VPOS="1084" WIDTH="3" HEIGHT="45" GC="0.8837">
+                                <Shape>
+                                    <Polygon POINTS="543 1084 546 1129 546 1129 543 1084"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_415" CONTENT="i" HPOS="571" VPOS="1084" WIDTH="3" HEIGHT="43" GC="0.8977">
+                                <Shape>
+                                    <Polygon POINTS="571 1084 574 1127 574 1127 571 1084"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_416" CONTENT="s" HPOS="585" VPOS="1084" WIDTH="3" HEIGHT="42" GC="0.8126">
+                                <Shape>
+                                    <Polygon POINTS="585 1084 588 1126 588 1126 585 1084"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_417" CONTENT="t" HPOS="606" VPOS="1083" WIDTH="3" HEIGHT="43" GC="0.8433">
+                                <Shape>
+                                    <Polygon POINTS="606 1083 609 1126 609 1126 606 1083"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_418" CONTENT="o" HPOS="620" VPOS="1083" WIDTH="3" HEIGHT="49" GC="0.9202">
+                                <Shape>
+                                    <Polygon POINTS="620 1083 623 1132 623 1132 620 1083"/>
+                                </Shape>
+                            </Glyph>
+                            <Glyph ID="char_419" CONTENT="r" HPOS="635" VPOS="1083" WIDTH="3" HEIGHT="54" GC="0.7867">
+                                <Shape>
+                                    <Polygon POINTS="635 1083 638 1137 638 1137 635 1083"/>
+                                </Shape>
+                            </Glyph>
+                        </String>
+                    </TextLine>
+</TextBlock>
+                <TextBlock ID="_503d0629-cec5-4c1f-9949-45b58c5c3373" HPOS="317" VPOS="1257" WIDTH="331" HEIGHT="129" TAGREFS="TYPE_2">
+<Shape>
+                        <Polygon POINTS="455 1257 648 1282 633 1331 522 1352 618 1367 618 1381 463 1386 451 1346 317 1331 327 1277 352 1297 372 1277 406 1292 455 1257"/>
+                    </Shape>
+                    <TextLine ID="_964428e7-4195-4b78-9370-e91ea39f6d1a" HPOS="460" VPOS="1267" WIDTH="87" HEIGHT="84" BASELINE="460 1312 547 1312" TAGREFS="TYPE_1">
+                        <Shape>
+                            <Polygon POINTS="460 1312 460 1351 547 1337 547 1312 547 1281 460 1267 460 1312"/>
+                        </Shape>
+                        <String CONTENT=""/>
+                    </TextLine>
+</TextBlock>
+                <TextBlock ID="_af7b761a-3a2b-4b5d-b48c-5ec20bf7e799" HPOS="45" VPOS="0" WIDTH="29" HEIGHT="28" TAGREFS="TYPE_2">
+<Shape>
+                        <Polygon POINTS="62 0 74 3 55 28 45 15 62 0"/>
+                    </Shape></TextBlock>
+                <TextBlock ID="_a1ac4179-ae73-483d-b4df-28952166b6b3" HPOS="689" VPOS="2172" WIDTH="24" HEIGHT="29" TAGREFS="TYPE_2">
+<Shape>
+                        <Polygon POINTS="697 2172 713 2182 708 2201 689 2196 697 2172"/>
+                    </Shape></TextBlock>
+            </PrintSpace>
+        </Page>
+    </Layout>
+</alto>
