@@ -54,3 +54,9 @@ data/
 └── llm-analysis/
     └── gosheim_1-01_pg0001.json  # Structured extraction results from the LLM
 ```
+
+## Resulsts
+
+Results of the llm can be combined in one csv with the script `src/collect-llm-analyis.py`. The raw llm results are also stored in [`data/results/raw_llm_analyis.csv`](data/results/raw_llm_analyis.csv). 
+
+I then crosschecked every record and corrected the origins in the file [`data/results/evaluated_results.xlsx`](data/results/evaluated_results.xlsx). I also added some statistics.
