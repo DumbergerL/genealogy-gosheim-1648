@@ -1,0 +1,83 @@
+[
+    {
+        "entry_number": null,
+        "date_transcribed": "mlo 1 652\nmense Septembris.\nDie 17",
+        "date_translated": "1652-09-17",
+        "bride_name": "Margreta Streusin Melcherie",
+        "bride_origin_transcribed": "Grosetfirgen",
+        "bride_origin_translated": "Gosheim",
+        "groom_name": "Leonardt Joa unis Leinfeldes",
+        "groom_origin_transcribed": "tlotzheim",
+        "groom_origin_translated": "Lutzheim",
+        "witnesses": [
+            {
+                "name": "pcllis Schreidt",
+                "origin_transcribed": "Hoppirgen",
+                "origin_translated": "Hoppingen"
+            },
+            {
+                "name": "Cosfar lischer",
+                "origin_transcribed": "Hoppirgen",
+                "origin_translated": "Hoppingen"
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "Anno 1 652.\nMense Fau Februory\nDie la",
+        "date_translated": null,
+        "bride_name": "Margreta toannis Dosxers",
+        "bride_origin_transcribed": "ad nuu Sornalo",
+        "bride_origin_translated": null,
+        "groom_name": "Caspar melchions Heintens",
+        "groom_origin_transcribed": "Heusheim",
+        "groom_origin_translated": "Huisheim",
+        "witnesses": [
+            {
+                "name": "pellin pösner",
+                "origin_transcribed": "Hensomere",
+                "origin_translated": "Huisheim"
+            },
+            {
+                "name": "Leouardt vischer",
+                "origin_transcribed": "Hensomere",
+                "origin_translated": "Huisheim"
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "Febr: 1 653.\n17 huiqu",
+        "date_translated": "1653-02-17",
+        "bride_name": "Borbara Bultusar Wixter",
+        "bride_origin_transcribed": "Goshoimensis",
+        "bride_origin_translated": "Gosheim",
+        "groom_name": "Jeanner Helmier",
+        "groom_origin_transcribed": "peonheincenser",
+        "groom_origin_translated": null,
+        "witnesses": []
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "Aprilis\n29",
+        "date_translated": "1653-04-29",
+        "bride_name": "Apollonia Leonardi stehlens",
+        "bride_origin_transcribed": "priectut",
+        "bride_origin_translated": null,
+        "groom_name": "Georguis Mathei Schtoengers",
+        "groom_origin_transcribed": "Embhen",
+        "groom_origin_translated": "Emmingen",
+        "witnesses": [
+            {
+                "name": "Casparpe boldt",
+                "origin_transcribed": "Heustemenses",
+                "origin_translated": "Huisheim"
+            },
+            {
+                "name": "Conradt Daur",
+                "origin_transcribed": "Heustemenses",
+                "origin_translated": "Huisheim"
+            }
+        ]
+    }
+]

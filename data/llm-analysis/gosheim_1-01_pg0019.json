@@ -1,0 +1,140 @@
+[
+    {
+        "entry_number": null,
+        "date_transcribed": "Febr.j 650 22 huiy",
+        "date_translated": "1650-02-22",
+        "bride_name": "Sibilla Ioannis Deblers de Monck filia relicta",
+        "bride_origin_transcribed": "de Manck",
+        "bride_origin_translated": null,
+        "groom_name": "Mattheus Fischer Leonardi filius",
+        "groom_origin_transcribed": "deAmeruc",
+        "groom_origin_translated": null,
+        "witnesses": [
+            {
+                "name": "Michael Debler",
+                "origin_transcribed": "Husheimenses",
+                "origin_translated": "Huisheim"
+            },
+            {
+                "name": "Caspar Gruber",
+                "origin_transcribed": "Husheimenses",
+                "origin_translated": "Huisheim"
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "Eo tuuo coniaactoa",
+        "date_translated": null,
+        "bride_name": "Ioannis Leirfeldesslia",
+        "bride_origin_transcribed": null,
+        "bride_origin_translated": null,
+        "groom_name": "Georgius georp labers",
+        "groom_origin_transcribed": null,
+        "groom_origin_translated": null,
+        "witnesses": [
+            {
+                "name": "Heyelea",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Joan",
+                "origin_transcribed": null,
+                "origin_translated": null
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "huiu",
+        "date_translated": null,
+        "bride_name": "Margreta Iannis Mayrs",
+        "bride_origin_transcribed": "de Deiser¬ dorf",
+        "bride_origin_translated": "Deisenhofen",
+        "groom_name": "ioannes sictiae lis Hochlehners",
+        "groom_origin_transcribed": "de Deifendorf dixce sis Sallzburgensis",
+        "groom_origin_translated": "Deisenhofen",
+        "witnesses": [
+            {
+                "name": "Iear: Ertel",
+                "origin_transcribed": "porochia Hin cenfis",
+                "origin_translated": null
+            },
+            {
+                "name": "Joannes Hecel",
+                "origin_transcribed": "purcia EpensRirchen",
+                "origin_translated": "Eberskirchen"
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "Mai 16",
+        "date_translated": null,
+        "bride_name": "Apollonia Doannis Welzstei",
+        "bride_origin_transcribed": null,
+        "bride_origin_translated": null,
+        "groom_name": "Joar Burchort Gemma Michaelis filius",
+        "groom_origin_transcribed": "Irgolstadi„ anus",
+        "groom_origin_translated": "Ingolstadt",
+        "witnesses": [
+            {
+                "name": "Georzig Greber",
+                "origin_transcribed": "eoemensis",
+                "origin_translated": null
+            },
+            {
+                "name": "Thomas Wez sem",
+                "origin_transcribed": "de SBuchoorf",
+                "origin_translated": "Buchdorf"
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "Auusts huius",
+        "date_translated": null,
+        "bride_name": "Mana Georpy voels",
+        "bride_origin_transcribed": "de tinssett",
+        "bride_origin_translated": null,
+        "groom_name": "Joannes leonordi Allinpers",
+        "groom_origin_transcribed": "de denberz",
+        "groom_origin_translated": null,
+        "witnesses": [
+            {
+                "name": "tornner prop",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Joanne Heckel",
+                "origin_transcribed": "Fersstenerso",
+                "origin_translated": null
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "September 26. hung",
+        "date_translated": null,
+        "bride_name": "Anna nichaelis Dendler",
+        "bride_origin_transcribed": "ofathem",
+        "bride_origin_translated": null,
+        "groom_name": "Georgius Schuester",
+        "groom_origin_transcribed": "de Gosheim",
+        "groom_origin_translated": "Gosheim",
+        "witnesses": [
+            {
+                "name": "Joan zinroffer",
+                "origin_transcribed": "gesheimeres",
+                "origin_translated": "Gosheim"
+            },
+            {
+                "name": "Botter Lebitein",
+                "origin_transcribed": "gesheimeres",
+                "origin_translated": "Gosheim"
+            }
+        ]
+    }
+]

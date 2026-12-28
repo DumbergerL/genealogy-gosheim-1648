@@ -1,0 +1,122 @@
+[
+    {
+        "entry_number": null,
+        "date_transcribed": "Aonco halutis 1 653 natrinconium contraferet mense May de 26.",
+        "date_translated": "1653-05-26",
+        "bride_name": "Glisabeta Joannis Fischer",
+        "bride_origin_transcribed": "de mainspach",
+        "bride_origin_translated": "Mainspach",
+        "groom_name": "Sebastianus Martini Simons",
+        "groom_origin_transcribed": "E hingen",
+        "groom_origin_translated": null,
+        "witnesses": [
+            {
+                "name": "Joan: Birclofer",
+                "origin_transcribed": "Goshe meises",
+                "origin_translated": "Gosheim"
+            },
+            {
+                "name": "Leonar dꝯ fiscer",
+                "origin_transcribed": "Goshe meises",
+                "origin_translated": "Gosheim"
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "Iuliq. huio meeruat patriounium",
+        "date_translated": null,
+        "bride_name": "Agnes Melchioris Heinten",
+        "bride_origin_transcribed": "de Heuheim",
+        "bride_origin_translated": "Heuheim",
+        "groom_name": "prechior avar wortias detteusq heim",
+        "groom_origin_transcribed": "detteusq heim",
+        "groom_origin_translated": "Heuheim",
+        "witnesses": [
+            {
+                "name": "Caspar woden",
+                "origin_transcribed": "Heustemenses",
+                "origin_translated": "Heuheim"
+            },
+            {
+                "name": "Joan: Heinter",
+                "origin_transcribed": "Heustemenses",
+                "origin_translated": "Heuheim"
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "19 huiu contraserual seatrimonium",
+        "date_translated": "1653-07-19",
+        "bride_name": "Catharina teonardi xan ders",
+        "bride_origin_transcribed": "de Hecelingen",
+        "bride_origin_translated": "Hecelingen",
+        "groom_name": "Caspar Gmiber senior",
+        "groom_origin_transcribed": "deHfeus„ hinu",
+        "groom_origin_translated": "Heuheim",
+        "witnesses": [
+            {
+                "name": "caspar R Riedoms",
+                "origin_transcribed": "Heusheimersen",
+                "origin_translated": "Heuheim"
+            },
+            {
+                "name": "cospar pebildt",
+                "origin_transcribed": "Heusheimersen",
+                "origin_translated": "Heuheim"
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "October. 29 huig.",
+        "date_translated": "1653-10-29",
+        "bride_name": "Mara Steyhoni Halsers",
+        "bride_origin_transcribed": "de Schontero",
+        "bride_origin_translated": "Schönberg",
+        "groom_name": "Joan: Georog Hamberge",
+        "groom_origin_transcribed": "de liez supenona Aestna",
+        "groom_origin_translated": "Linz",
+        "witnesses": [
+            {
+                "name": "Lconorardt Schimuier",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Melhe of.",
+                "origin_transcribed": null,
+                "origin_translated": null
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "E odem die copulati sunt",
+        "date_translated": "1653-10-29",
+        "bride_name": "maria Georoy prafia",
+        "bride_origin_transcribed": "de Mosheim",
+        "bride_origin_translated": "Mosheim",
+        "groom_name": "petrus pigalo Vdalnici Digali",
+        "groom_origin_transcribed": "de in grembandin",
+        "groom_origin_translated": "Graubünden",
+        "witnesses": [
+            {
+                "name": "Jacob Gib.",
+                "origin_transcribed": "Gothemens",
+                "origin_translated": "Gosheim"
+            },
+            {
+                "name": "Battas Storck.",
+                "origin_transcribed": "Gothemens",
+                "origin_translated": "Gosheim"
+            },
+            {
+                "name": "Baltar Dombergen",
+                "origin_transcribed": "Gothemens",
+                "origin_translated": "Gosheim"
+            }
+        ]
+    }
+]

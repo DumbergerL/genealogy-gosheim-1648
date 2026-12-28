@@ -1,0 +1,48 @@
+[
+    {
+        "entry_number": null,
+        "date_transcribed": "ebruano",
+        "date_translated": null,
+        "bride_name": "Blandina Wolf",
+        "bride_origin_transcribed": "Gurdelshein",
+        "bride_origin_translated": null,
+        "groom_name": "Battasar Georgy Brizlers",
+        "groom_origin_transcribed": "Murdinger",
+        "groom_origin_translated": null,
+        "witnesses": [
+            {
+                "name": "Leonardus Bithwamer",
+                "origin_transcribed": "parcaa Fea Ret",
+                "origin_translated": null
+            },
+            {
+                "name": "Joannes Nayel",
+                "origin_transcribed": "parochia mund lin persis",
+                "origin_translated": null
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": null,
+        "date_translated": null,
+        "bride_name": "Apollonia Buttasa Schmidts",
+        "bride_origin_transcribed": "Fenstet",
+        "bride_origin_translated": null,
+        "groom_name": "Ludouicus Stephani Reimos",
+        "groom_origin_transcribed": "Ruspach",
+        "groom_origin_translated": null,
+        "witnesses": [
+            {
+                "name": "Joannes Cadrs",
+                "origin_transcribed": "Tinfstet",
+                "origin_translated": null
+            },
+            {
+                "name": "Carolus Daur",
+                "origin_transcribed": "Heusreim",
+                "origin_translated": null
+            }
+        ]
+    }
+]

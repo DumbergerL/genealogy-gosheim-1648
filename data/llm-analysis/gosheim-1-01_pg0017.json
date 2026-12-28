@@ -1,0 +1,117 @@
+[
+    {
+        "entry_number": null,
+        "date_transcribed": "October. 25 huiꝯs",
+        "date_translated": null,
+        "bride_name": "Margreta Georoy Tomillers",
+        "bride_origin_transcribed": "de Voshem",
+        "bride_origin_translated": "Gosheim",
+        "groom_name": "Georoe Georoy tussers",
+        "groom_origin_transcribed": "de morheim",
+        "groom_origin_translated": "Monheim",
+        "witnesses": [
+            {
+                "name": "Melctuor Lomister",
+                "origin_transcribed": "Gosheimenses",
+                "origin_translated": "Gosheim"
+            },
+            {
+                "name": "Leonordt PecR",
+                "origin_transcribed": "Gosheimenses",
+                "origin_translated": "Gosheim"
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "Nouember. 22 huius",
+        "date_translated": null,
+        "bride_name": "Apollonia Joanai Durmers",
+        "bride_origin_transcribed": "tsett",
+        "bride_origin_translated": null,
+        "groom_name": "Barthulmeus Joannis Deblers",
+        "groom_origin_transcribed": "de puarc",
+        "groom_origin_translated": null,
+        "witnesses": [
+            {
+                "name": "doannes Durmer",
+                "origin_transcribed": "Heusheirienf",
+                "origin_translated": "Huisheim"
+            },
+            {
+                "name": "prichaet Deller",
+                "origin_transcribed": "Heusheirienf",
+                "origin_translated": "Huisheim"
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "finno 1 bao. Merse Januario, die 10",
+        "date_translated": "1660-01-10",
+        "bride_name": "Apollonia Sebastiari Volhana",
+        "bride_origin_transcribed": "de Bosheim",
+        "bride_origin_translated": "Gosheim",
+        "groom_name": "Joannes Ardreae nofrer",
+        "groom_origin_transcribed": "de Monheim",
+        "groom_origin_translated": "Monheim",
+        "witnesses": [
+            {
+                "name": "Joannes Pirchoffer",
+                "origin_transcribed": "Golheimcenfes",
+                "origin_translated": "Gosheim"
+            },
+            {
+                "name": "Battas moff",
+                "origin_transcribed": "Golheimcenfes",
+                "origin_translated": "Gosheim"
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "que huius",
+        "date_translated": null,
+        "bride_name": "Anma Adami tuns ulzeor",
+        "bride_origin_transcribed": null,
+        "bride_origin_translated": null,
+        "groom_name": "Battasarus Caspari Schulera",
+        "groom_origin_transcribed": "de Mundliao",
+        "groom_origin_translated": "Mündling",
+        "witnesses": [
+            {
+                "name": "caspe",
+                "origin_transcribed": "lenn",
+                "origin_translated": null
+            },
+            {
+                "name": "Glow",
+                "origin_transcribed": "Geme",
+                "origin_translated": null
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "prinio huiur",
+        "date_translated": null,
+        "bride_name": "Anna Leonardistelins",
+        "bride_origin_transcribed": "de sricastat",
+        "bride_origin_translated": null,
+        "groom_name": "doannes esser",
+        "groom_origin_transcribed": "vecuur Hensheimcenfis",
+        "groom_origin_translated": "Huisheim",
+        "witnesses": [
+            {
+                "name": "laspas Greber",
+                "origin_transcribed": "Heastieincentes",
+                "origin_translated": "Huisheim"
+            },
+            {
+                "name": "caspar Berchoadt",
+                "origin_transcribed": "Heastieincentes",
+                "origin_translated": "Huisheim"
+            }
+        ]
+    }
+]

@@ -1,0 +1,99 @@
+[
+    {
+        "entry_number": 29,
+        "date_transcribed": "29 hun ... 28 Septembo Anno j 654",
+        "date_translated": "1654-09-29",
+        "bride_name": "Marynta toanis Lintz",
+        "bride_origin_transcribed": "de Heusheim",
+        "bride_origin_translated": "Heusheim",
+        "groom_name": "philippus Wolfgargi Neseldalers",
+        "groom_origin_transcribed": "de pidingen",
+        "groom_origin_translated": null,
+        "witnesses": [
+            {
+                "name": "Leorandꝯ Visiher",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Jacot Cib",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Baltas Damberger",
+                "origin_transcribed": null,
+                "origin_translated": null
+            }
+        ]
+    },
+    {
+        "entry_number": 23,
+        "date_transcribed": "Miense povencbrs 1654",
+        "date_translated": null,
+        "bride_name": "mana Sebastan vollons",
+        "bride_origin_transcribed": "de noshein",
+        "bride_origin_translated": "Gosheim",
+        "groom_name": "michael Faehler",
+        "groom_origin_transcribed": null,
+        "groom_origin_translated": null,
+        "witnesses": [
+            {
+                "name": "Balsaraus",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Gistoph: Fackler",
+                "origin_transcribed": "porchia Tasta is et postirss Hruslimonsis",
+                "origin_translated": null
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "die 8 tebruars ... j 655",
+        "date_translated": "1655-02-08",
+        "bride_name": "Anna Juannis Juage",
+        "bride_origin_transcribed": "de Hensteim",
+        "bride_origin_translated": "Heusheim",
+        "groom_name": "Jounnes laspan Gmibers",
+        "groom_origin_transcribed": "de Heussieim",
+        "groom_origin_translated": "Heusheim",
+        "witnesses": [
+            {
+                "name": "Joar Samuel Griermair",
+                "origin_transcribed": "prior Heusheimensis",
+                "origin_translated": "Heusheim"
+            },
+            {
+                "name": "Battar Weyner",
+                "origin_transcribed": "posterior Gosheimensis",
+                "origin_translated": "Gosheim"
+            }
+        ]
+    },
+    {
+        "entry_number": 10,
+        "date_transcribed": "Mense April: 10",
+        "date_translated": null,
+        "bride_name": "Cathanna Joan: Volhans",
+        "bride_origin_transcribed": "de Gosseim",
+        "bride_origin_translated": "Gosheim",
+        "groom_name": "mathias Naule",
+        "groom_origin_transcribed": "von Schrantz in graubinden",
+        "groom_origin_translated": "Schrans",
+        "witnesses": [
+            {
+                "name": "Leonards Fischer",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Sebastian Gosheimeiser",
+                "origin_transcribed": null,
+                "origin_translated": null
+            }
+        ]
+    }
+]

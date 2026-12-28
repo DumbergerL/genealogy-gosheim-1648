@@ -1,0 +1,122 @@
+[
+    {
+        "entry_number": 19,
+        "date_transcribed": "iog Ano 1651",
+        "date_translated": null,
+        "bride_name": "Maria Baltasari Wieher p.m.",
+        "bride_origin_transcribed": null,
+        "bride_origin_translated": null,
+        "groom_name": "Tobias Baltasari Wagners",
+        "groom_origin_transcribed": "Gosheim",
+        "groom_origin_translated": "Gosheim",
+        "witnesses": [
+            {
+                "name": "Michael Lieder",
+                "origin_transcribed": "Gosheimenses",
+                "origin_translated": "Gosheim"
+            },
+            {
+                "name": "Georgius Vetsch",
+                "origin_transcribed": "Gosheimenses",
+                "origin_translated": "Gosheim"
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "12 duius",
+        "date_translated": "1651-06-12",
+        "bride_name": "Brigitta Caspari Grubers",
+        "bride_origin_transcribed": "Heusheim",
+        "bride_origin_translated": "Heusheim",
+        "groom_name": "Georgius Joannis Steckers",
+        "groom_origin_transcribed": "Heusheim",
+        "groom_origin_translated": "Heusheim",
+        "witnesses": [
+            {
+                "name": "Samuel Griesmair",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Casparus Hiemayr",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Jacob Eib",
+                "origin_transcribed": null,
+                "origin_translated": null
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "q̄ huuo",
+        "date_translated": null,
+        "bride_name": "Anna Joannis Teinfelders",
+        "bride_origin_transcribed": "Heusheim",
+        "bride_origin_translated": "Heusheim",
+        "groom_name": "Laurentius Melchior Deiters",
+        "groom_origin_transcribed": "Heusheim",
+        "groom_origin_translated": "Heusheim",
+        "witnesses": [
+            {
+                "name": "Baltas From",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Georgius Rösner",
+                "origin_transcribed": null,
+                "origin_translated": null
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "7 putrimonium",
+        "date_translated": "1651-07-07",
+        "bride_name": "Anna Ronilundt Cornaty Schleichers",
+        "bride_origin_transcribed": "Mastrich",
+        "bride_origin_translated": "Maastricht",
+        "groom_name": "Franciscus Bon",
+        "groom_origin_transcribed": "Burgunds",
+        "groom_origin_translated": null,
+        "witnesses": [
+            {
+                "name": "Georgius Schuler",
+                "origin_transcribed": "Mirdlirgenses",
+                "origin_translated": null
+            },
+            {
+                "name": "Wilhelmus Gollifi",
+                "origin_transcribed": "Mirdlirgenses",
+                "origin_translated": null
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "21 hing",
+        "date_translated": "1651-08-21",
+        "bride_name": "Barbara Jacobi Deinigers",
+        "bride_origin_transcribed": "Dissingen",
+        "bride_origin_translated": "Dissingen",
+        "groom_name": "Samuel Griesmayr",
+        "groom_origin_transcribed": "Heusheim",
+        "groom_origin_translated": "Heusheim",
+        "witnesses": [
+            {
+                "name": "Baltas From",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Michael Debler",
+                "origin_transcribed": null,
+                "origin_translated": null
+            }
+        ]
+    }
+]

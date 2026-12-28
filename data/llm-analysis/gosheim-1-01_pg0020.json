@@ -1,0 +1,145 @@
+[
+    {
+        "entry_number": null,
+        "date_transcribed": "12 Janu",
+        "date_translated": "1651-01-12",
+        "bride_name": "Apollonia Caspari Grubers",
+        "bride_origin_transcribed": "Heusheim",
+        "bride_origin_translated": "Huisheim",
+        "groom_name": "Baltasarus Wagner",
+        "groom_origin_transcribed": "Gosheimensis",
+        "groom_origin_translated": "Gosheim",
+        "witnesses": [
+            {
+                "name": "Samuel Griesmair",
+                "origin_transcribed": "Heusheimensis",
+                "origin_translated": "Huisheim"
+            },
+            {
+                "name": "Michael Linder",
+                "origin_transcribed": "Gosheimensis",
+                "origin_translated": "Gosheim"
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "13 huius",
+        "date_translated": "1651-02-13",
+        "bride_name": "Anna Caspari Pistoris",
+        "bride_origin_transcribed": "Fünfstett",
+        "bride_origin_translated": "Fünfstetten",
+        "groom_name": "Ioannes Leonardi Aulferers",
+        "groom_origin_transcribed": "Fünfstett",
+        "groom_origin_translated": "Fünfstetten",
+        "witnesses": [
+            {
+                "name": "Ioannes Ender",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Ioan: Durmer",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Ioan Hecker",
+                "origin_transcribed": "Fünfstettensis",
+                "origin_translated": "Fünfstetten"
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "eodem die",
+        "date_translated": "1651-02-13",
+        "bride_name": "Appollonia Galli Fischer",
+        "bride_origin_transcribed": null,
+        "bride_origin_translated": null,
+        "groom_name": "Sebastianus Sebastiani Volkaar",
+        "groom_origin_transcribed": "Gosheim",
+        "groom_origin_translated": "Gosheim",
+        "witnesses": [
+            {
+                "name": "Baltasarus Fackler",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Ioannes Bair",
+                "origin_transcribed": "Molitorer ad rivum Schwalb",
+                "origin_translated": null
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "7 huius",
+        "date_translated": null,
+        "bride_name": "Walburg Ioannis Lorillers",
+        "bride_origin_transcribed": "Gosheim",
+        "bride_origin_translated": "Gosheim",
+        "groom_name": "Baltasarus Sebastiani Dumbergers",
+        "groom_origin_transcribed": "Edeisendorf",
+        "groom_origin_translated": null,
+        "witnesses": [
+            {
+                "name": "Iacob Gil",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Ioannes Hochstetter",
+                "origin_transcribed": null,
+                "origin_translated": null
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "13 huius",
+        "date_translated": null,
+        "bride_name": "Ursula Ioannis Mayrs",
+        "bride_origin_transcribed": "Rottenberg bey Dachsfürg",
+        "bride_origin_translated": null,
+        "groom_name": "Gregorius Georgii Hiemars",
+        "groom_origin_transcribed": "Weilheim",
+        "groom_origin_translated": null,
+        "witnesses": [
+            {
+                "name": "Conradus Saur",
+                "origin_transcribed": "Heusheim",
+                "origin_translated": "Huisheim"
+            },
+            {
+                "name": "Sebastian Goil",
+                "origin_transcribed": "Gosheim",
+                "origin_translated": "Gosheim"
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "6. huius",
+        "date_translated": null,
+        "bride_name": "Catharina Thomae Gartners",
+        "bride_origin_transcribed": "Oberhausen",
+        "bride_origin_translated": null,
+        "groom_name": "Georgius Lindermair",
+        "groom_origin_transcribed": "Buckdorf",
+        "groom_origin_translated": null,
+        "witnesses": [
+            {
+                "name": "Ioan: Durmer",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Ioan Raier",
+                "origin_transcribed": "Fünfstetten",
+                "origin_translated": "Fünfstetten"
+            }
+        ]
+    }
+]

@@ -1,0 +1,104 @@
+[
+    {
+        "entry_number": null,
+        "date_transcribed": "Anno 1653. Mense Nouembris 25",
+        "date_translated": "1653-11-25",
+        "bride_name": "Anna Gruber",
+        "bride_origin_transcribed": "de Heusheim",
+        "bride_origin_translated": "Heusheim",
+        "groom_name": "Baltas Mayer",
+        "groom_origin_transcribed": "de Heusheim",
+        "groom_origin_translated": "Heusheim",
+        "witnesses": [
+            {
+                "name": "Baltas From",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Caspar Gruber",
+                "origin_transcribed": "Junior Heusheim",
+                "origin_translated": "Heusheim"
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "Anno 1654. mense Julij ultimo",
+        "date_translated": "1654-07-31",
+        "bride_name": "Catharina Geller",
+        "bride_origin_transcribed": "ex pago vulgo Leinen apud Kaufpeuren",
+        "bride_origin_translated": null,
+        "groom_name": "Peter Hudmacher",
+        "groom_origin_transcribed": null,
+        "groom_origin_translated": null,
+        "witnesses": [
+            {
+                "name": "Thomas Spilberger",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Martin Wember",
+                "origin_transcribed": "Gosheimensis",
+                "origin_translated": "Gosheim"
+            },
+            {
+                "name": "alter Heusheimensis",
+                "origin_transcribed": "Heusheimensis",
+                "origin_translated": "Heusheim"
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "Augusti 17",
+        "date_translated": "1654-08-17",
+        "bride_name": "Maria Fetscher",
+        "bride_origin_transcribed": "de Gosheim",
+        "bride_origin_translated": "Gosheim",
+        "groom_name": "Balthasar Ertlen",
+        "groom_origin_transcribed": "de Dietpeting",
+        "groom_origin_translated": null,
+        "witnesses": [
+            {
+                "name": "Leonordt Vischer",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Joan Ertlen",
+                "origin_transcribed": "Gosheimensis",
+                "origin_translated": "Gosheim"
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "September 22",
+        "date_translated": "1654-09-22",
+        "bride_name": "Apollonia Bartholomai",
+        "bride_origin_transcribed": "de Moris",
+        "bride_origin_translated": null,
+        "groom_name": "Nicolaus Georgij Eisenbart",
+        "groom_origin_transcribed": "de Rottenberg",
+        "groom_origin_translated": null,
+        "witnesses": [
+            {
+                "name": "Joan. Reinhart Purmer",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Georgius Eisenbart",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Georgius Debler",
+                "origin_transcribed": null,
+                "origin_translated": null
+            }
+        ]
+    }
+]

@@ -1,0 +1,117 @@
+[
+    {
+        "entry_number": null,
+        "date_transcribed": "mense Aprilis. die 15",
+        "date_translated": "1652-04-15",
+        "bride_name": "Eva Georgij Schöners Vidua relicta",
+        "bride_origin_transcribed": "de Hteusieim",
+        "bride_origin_translated": "Hainsheim",
+        "groom_name": "Bartholomeus Leonardi Heinkens",
+        "groom_origin_transcribed": "de V7 Mayingen",
+        "groom_origin_translated": "Untermässing",
+        "witnesses": [
+            {
+                "name": "Thomas Spilsperger",
+                "origin_transcribed": "Heusteincensium",
+                "origin_translated": "Hainsheim"
+            },
+            {
+                "name": "Michael Linder",
+                "origin_transcribed": "Goshemensis",
+                "origin_translated": "Gosheim"
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "21 huius",
+        "date_translated": "1652-04-21",
+        "bride_name": "Apollonia Joannis Pebolds",
+        "bride_origin_transcribed": "de Heusheim",
+        "bride_origin_translated": "Hainsheim",
+        "groom_name": "Joachim Joannis Ernest Hans",
+        "groom_origin_transcribed": "de Heuberg",
+        "groom_origin_translated": "Heuberg",
+        "witnesses": [
+            {
+                "name": "Andreas Pentner",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Caspar Gruber",
+                "origin_transcribed": null,
+                "origin_translated": null
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "29 Aprilis",
+        "date_translated": "1652-04-29",
+        "bride_name": "Apollonia Joannis Bolfingers Vidua relicta",
+        "bride_origin_transcribed": "de Gosheim",
+        "bride_origin_translated": "Gosheim",
+        "groom_name": "Paulus Prater Viduus",
+        "groom_origin_transcribed": "Pettersis",
+        "groom_origin_translated": "Petersbuch",
+        "witnesses": [
+            {
+                "name": "Baltas Wasser",
+                "origin_transcribed": "Gosheim",
+                "origin_translated": "Gosheim"
+            },
+            {
+                "name": "Baltas Wendinger",
+                "origin_transcribed": "Pettersis",
+                "origin_translated": "Petersbuch"
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "July 8 Anno 1652.",
+        "date_translated": "1652-07-08",
+        "bride_name": "Anna Balthasari Deiters Vidua relicta",
+        "bride_origin_transcribed": "de Tirsfett",
+        "bride_origin_translated": "Titting",
+        "groom_name": "Stephanus Braun Viduus",
+        "groom_origin_transcribed": "parochia Heushemensi",
+        "groom_origin_translated": "Hainsheim",
+        "witnesses": [
+            {
+                "name": "Leonardt Fischer",
+                "origin_transcribed": "parochia Gosheimensis",
+                "origin_translated": "Gosheim"
+            },
+            {
+                "name": "Melchior Gerst",
+                "origin_transcribed": "parochia Gosheimensis",
+                "origin_translated": "Gosheim"
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "July 22 huius",
+        "date_translated": "1652-07-22",
+        "bride_name": "Sophia Georgij Ferschers relicta",
+        "bride_origin_transcribed": "de Hofandriving",
+        "bride_origin_translated": "Hofstetten",
+        "groom_name": "Georgius Leonardi Foikters",
+        "groom_origin_transcribed": "de Amberbaf",
+        "groom_origin_translated": "Ammerfeld",
+        "witnesses": [
+            {
+                "name": "Martin Ama",
+                "origin_transcribed": "Gosheimenses",
+                "origin_translated": "Gosheim"
+            },
+            {
+                "name": "Melchior Wagner",
+                "origin_transcribed": "Gosheimenses",
+                "origin_translated": "Gosheim"
+            }
+        ]
+    }
+]

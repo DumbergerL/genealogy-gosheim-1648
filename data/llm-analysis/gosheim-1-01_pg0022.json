@@ -1,0 +1,122 @@
+[
+    {
+        "entry_number": null,
+        "date_transcribed": null,
+        "date_translated": null,
+        "bride_name": "Maria Georgij Fillers",
+        "bride_origin_transcribed": "de Liechtenstain ex Austria inferior",
+        "bride_origin_translated": null,
+        "groom_name": "Wolfgang Christoph Sebastiani de Wels",
+        "groom_origin_transcribed": null,
+        "groom_origin_translated": null,
+        "witnesses": [
+            {
+                "name": "Wilhelm Nidas Schäfer",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Gottfridt Weiss",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Joan: Glünckh",
+                "origin_transcribed": null,
+                "origin_translated": null
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "October 23 huiq",
+        "date_translated": "1651-10-23",
+        "bride_name": "Eva Georgij Heckhlas",
+        "bride_origin_transcribed": "de Finshet",
+        "bride_origin_translated": null,
+        "groom_name": "Alexander Joannis Schmidts",
+        "groom_origin_transcribed": "de Öttingen",
+        "groom_origin_translated": "Oettingen in Bayern",
+        "witnesses": [
+            {
+                "name": "Joannes Paier",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Caspar Ferg",
+                "origin_transcribed": "Finshetterser",
+                "origin_translated": null
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "Novemb: 6 huiq",
+        "date_translated": "1651-11-06",
+        "bride_name": "Sibilla Georgij Sefriets",
+        "bride_origin_transcribed": "de lab",
+        "bride_origin_translated": null,
+        "groom_name": "Michael Michaelis Heckels",
+        "groom_origin_transcribed": "de Heusheim",
+        "groom_origin_translated": "Hausheim",
+        "witnesses": [
+            {
+                "name": "Baltus From",
+                "origin_transcribed": "Heusheimenser",
+                "origin_translated": "Hausheim"
+            },
+            {
+                "name": "Michael Debler",
+                "origin_transcribed": "Heusheimenser",
+                "origin_translated": "Hausheim"
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "Anj 651. mense febr: die sexto",
+        "date_translated": "1651-02-06",
+        "bride_name": "Anna Baltasar Vlrichs",
+        "bride_origin_transcribed": "de Gosheim",
+        "bride_origin_translated": "Gosheim",
+        "groom_name": "Melchior Joannis Schrops",
+        "groom_origin_transcribed": "de Ötting",
+        "groom_origin_translated": "Oettingen in Bayern",
+        "witnesses": [
+            {
+                "name": "Michael Linder",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Joan: Fischer",
+                "origin_transcribed": null,
+                "origin_translated": null
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "Die undecimo",
+        "date_translated": "1651-02-11",
+        "bride_name": "Vrsula Steghair Struilens",
+        "bride_origin_transcribed": "von Haggenhaim",
+        "bride_origin_translated": "Haggenheim",
+        "groom_name": "Wolfgang Wolfganoj Gruber",
+        "groom_origin_transcribed": "de Tresam ex Bavaria",
+        "groom_origin_translated": null,
+        "witnesses": [
+            {
+                "name": "Martin Fochem",
+                "origin_transcribed": "Heusheimenser",
+                "origin_translated": "Hausheim"
+            },
+            {
+                "name": "Thomas Spilberger",
+                "origin_transcribed": "Heusheimenser",
+                "origin_translated": "Hausheim"
+            }
+        ]
+    }
+]

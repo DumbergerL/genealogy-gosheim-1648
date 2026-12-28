@@ -1,0 +1,117 @@
+[
+    {
+        "entry_number": null,
+        "date_transcribed": "9 huius",
+        "date_translated": "1649-02-09",
+        "bride_name": "Anna Joannis Fackler Vidua relicta",
+        "bride_origin_transcribed": null,
+        "bride_origin_translated": null,
+        "groom_name": "Michel Burtmiller",
+        "groom_origin_transcribed": "de Merdingen",
+        "groom_origin_translated": "Merdingen",
+        "witnesses": [
+            {
+                "name": "Georgius Facklo",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Georgius Gruber",
+                "origin_transcribed": null,
+                "origin_translated": null
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "Eodem die",
+        "date_translated": "1649-02-09",
+        "bride_name": "Maria Caspari Daurs",
+        "bride_origin_transcribed": "de Wolfesstat",
+        "bride_origin_translated": "Wolfesstat",
+        "groom_name": "Joan Georgius Jung",
+        "groom_origin_transcribed": "Gosheimensis",
+        "groom_origin_translated": "Gosheim",
+        "witnesses": [
+            {
+                "name": "Leonardus Gebeler",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Joannes Rucker",
+                "origin_transcribed": "prior Gosheim[ensis] et posterior Wolfesstettensis",
+                "origin_translated": null
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "12 huius",
+        "date_translated": "1649-06-12",
+        "bride_name": "Barbara Joan[nis] Deblers",
+        "bride_origin_transcribed": "de Heusheim",
+        "bride_origin_translated": "Heusheim",
+        "groom_name": "Conradus Egidij Daurs",
+        "groom_origin_transcribed": "de Wolzendorf",
+        "groom_origin_translated": "Wolzendorf",
+        "witnesses": [
+            {
+                "name": "Joan. Wendel",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Michel Debeler",
+                "origin_transcribed": null,
+                "origin_translated": null
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "13 huius",
+        "date_translated": "1649-06-13",
+        "bride_name": "Apollonia Caspari Brenners",
+        "bride_origin_transcribed": "de Finsstett",
+        "bride_origin_translated": "Finsstett",
+        "groom_name": "Georgius Laurentij Lochr",
+        "groom_origin_transcribed": "de Finsstett",
+        "groom_origin_translated": "Finsstett",
+        "witnesses": [
+            {
+                "name": "Caspar Beck",
+                "origin_transcribed": null,
+                "origin_translated": null
+            },
+            {
+                "name": "Joan. Endris",
+                "origin_transcribed": "Finsstettenses",
+                "origin_translated": "Finsstett"
+            }
+        ]
+    },
+    {
+        "entry_number": null,
+        "date_transcribed": "19 huius",
+        "date_translated": "1649-10-19",
+        "bride_name": "Maria Joannis Eisenbartta",
+        "bride_origin_transcribed": "de Mittelwegen",
+        "bride_origin_translated": "Mittelwegen",
+        "groom_name": "Joannes Baltasar Ziegelhonde",
+        "groom_origin_transcribed": "de Amberbach",
+        "groom_origin_translated": "Amberbach",
+        "witnesses": [
+            {
+                "name": "Sebastianus Pistor",
+                "origin_transcribed": "Finsstettensis",
+                "origin_translated": "Finsstett"
+            },
+            {
+                "name": "Georgius Eisenbart",
+                "origin_transcribed": "de Pottenberg",
+                "origin_translated": "Pottenberg"
+            }
+        ]
+    }
+]
